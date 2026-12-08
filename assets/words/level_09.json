@@ -1,0 +1,740 @@
+[
+  {
+    "id": "w_0901",
+    "bangla": "দেশ",
+    "accepted": [
+      "country",
+      "nation"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Bangladesh is our beloved country."
+  },
+  {
+    "id": "w_0902",
+    "bangla": "জনগণ",
+    "accepted": [
+      "people",
+      "citizens"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "The people voted in peaceful elections."
+  },
+  {
+    "id": "w_0903",
+    "bangla": "সরকার",
+    "accepted": [
+      "government"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "The government builds public roadways."
+  },
+  {
+    "id": "w_0904",
+    "bangla": "আইন",
+    "accepted": [
+      "law"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Every person must respect the national law."
+  },
+  {
+    "id": "w_0905",
+    "bangla": "শান্তি",
+    "accepted": [
+      "peace"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Diplomacy aims to maintain world peace."
+  },
+  {
+    "id": "w_0906",
+    "bangla": "যুদ্ধ",
+    "accepted": [
+      "war"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Dialogue prevents the tragedies of war."
+  },
+  {
+    "id": "w_0907",
+    "bangla": "স্বাধীনতা",
+    "accepted": [
+      "freedom",
+      "independence"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "We celebrate our historic independence."
+  },
+  {
+    "id": "w_0908",
+    "bangla": "বিজয়",
+    "accepted": [
+      "victory",
+      "triumph"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Victory was achieved through great sacrifice."
+  },
+  {
+    "id": "w_0909",
+    "bangla": "পতাকা",
+    "accepted": [
+      "flag"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Our green and red flag flutters proudly."
+  },
+  {
+    "id": "w_0910",
+    "bangla": "রাজা",
+    "accepted": [
+      "king"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "The ancient king ruled with justice."
+  },
+  {
+    "id": "w_0911",
+    "bangla": "রানী",
+    "accepted": [
+      "queen"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "The queen patronized schools and arts."
+  },
+  {
+    "id": "w_0912",
+    "bangla": "নেতা",
+    "accepted": [
+      "leader"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "An honest leader inspires trust."
+  },
+  {
+    "id": "w_0913",
+    "bangla": "মন্ত্রী",
+    "accepted": [
+      "minister"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "The minister announced educational reforms."
+  },
+  {
+    "id": "w_0914",
+    "bangla": "সমাজ",
+    "accepted": [
+      "society"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Mutual respect harmonizes modern society."
+  },
+  {
+    "id": "w_0915",
+    "bangla": "সংস্কৃতি",
+    "accepted": [
+      "culture"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Folk festivals reflect rich Bengali culture."
+  },
+  {
+    "id": "w_0916",
+    "bangla": "ইতিহাস",
+    "accepted": [
+      "history"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Study history to understand human progress."
+  },
+  {
+    "id": "w_0917",
+    "bangla": "ভাষা",
+    "accepted": [
+      "language"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Bangla is our cherished mother language."
+  },
+  {
+    "id": "w_0918",
+    "bangla": "শহীদ",
+    "accepted": [
+      "martyr"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "We pay tribute to the language martyrs."
+  },
+  {
+    "id": "w_0919",
+    "bangla": "স্মৃতিসৌধ",
+    "accepted": [
+      "monument",
+      "memorial"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "The National Memorial stands at Savar."
+  },
+  {
+    "id": "w_0920",
+    "bangla": "অধিকার",
+    "accepted": [
+      "right"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Education is a universal human right."
+  },
+  {
+    "id": "w_0921",
+    "bangla": "কর্তব্য",
+    "accepted": [
+      "duty"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Civic duty includes keeping neighborhoods clean."
+  },
+  {
+    "id": "w_0922",
+    "bangla": "সত্য",
+    "accepted": [
+      "truth"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Always uphold truth without hesitation."
+  },
+  {
+    "id": "w_0923",
+    "bangla": "মিথ্যা",
+    "accepted": [
+      "lie",
+      "falsehood"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Reject dishonesty and never tell a lie."
+  },
+  {
+    "id": "w_0924",
+    "bangla": "ন্যায়",
+    "accepted": [
+      "justice"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Courts strive to deliver impartial justice."
+  },
+  {
+    "id": "w_0925",
+    "bangla": "অন্যায়",
+    "accepted": [
+      "injustice",
+      "wrong"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Stand firmly against unfair injustice."
+  },
+  {
+    "id": "w_0926",
+    "bangla": "একতা",
+    "accepted": [
+      "unity"
+    ],
+    "level": 9,
+    "difficulty": "easy",
+    "example": "Unity gives strength to diverse communities."
+  },
+  {
+    "id": "w_0927",
+    "bangla": "গণতন্ত্র",
+    "accepted": [
+      "democracy"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Democratic processes empower citizens."
+  },
+  {
+    "id": "w_0928",
+    "bangla": "সংসদ",
+    "accepted": [
+      "parliament"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Members of parliament deliberate new legislation."
+  },
+  {
+    "id": "w_0929",
+    "bangla": "নির্বাচন",
+    "accepted": [
+      "election"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Citizens cast secret ballots during an election."
+  },
+  {
+    "id": "w_0930",
+    "bangla": "ভোট",
+    "accepted": [
+      "vote"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Exercising your right to vote shapes the future."
+  },
+  {
+    "id": "w_0931",
+    "bangla": "সংগ্রাম",
+    "accepted": [
+      "struggle"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "The freedom struggle demanded immense courage."
+  },
+  {
+    "id": "w_0932",
+    "bangla": "মুক্তিযুদ্ধ",
+    "accepted": [
+      "liberation war"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Our 1971 Liberation War is historic."
+  },
+  {
+    "id": "w_0933",
+    "bangla": "বীরত্ব",
+    "accepted": [
+      "heroism",
+      "valor"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Freedom fighters displayed inspiring valor."
+  },
+  {
+    "id": "w_0934",
+    "bangla": "সার্বভৌমত্ব",
+    "accepted": [
+      "sovereignty"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Armed forces defend territorial sovereignty."
+  },
+  {
+    "id": "w_0935",
+    "bangla": "জাতীয়তা",
+    "accepted": [
+      "nationality"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "State your nationality on visa forms."
+  },
+  {
+    "id": "w_0936",
+    "bangla": "আন্তর্জাতিক",
+    "accepted": [
+      "international"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "International cooperation solves climate challenges."
+  },
+  {
+    "id": "w_0937",
+    "bangla": "কূটনীতি",
+    "accepted": [
+      "diplomacy"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Peaceful diplomacy resolved cross-border disputes."
+  },
+  {
+    "id": "w_0938",
+    "bangla": "বৈষম্য",
+    "accepted": [
+      "discrimination"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Eliminate gender discrimination in workplaces."
+  },
+  {
+    "id": "w_0939",
+    "bangla": "সাম্য",
+    "accepted": [
+      "equality"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Promote social equality for all individuals."
+  },
+  {
+    "id": "w_0940",
+    "bangla": "ভ্রাতৃত্ব",
+    "accepted": [
+      "brotherhood",
+      "fraternity"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Cultivate universal fraternity across cultures."
+  },
+  {
+    "id": "w_0941",
+    "bangla": "মানবতা",
+    "accepted": [
+      "humanity"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Acts of charity affirm shared humanity."
+  },
+  {
+    "id": "w_0942",
+    "bangla": "উন্নয়ন",
+    "accepted": [
+      "development",
+      "progress"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Clean energy fosters sustainable development."
+  },
+  {
+    "id": "w_0943",
+    "bangla": "পরিকল্পনা",
+    "accepted": [
+      "plan",
+      "strategy"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "A well-researched strategy avoids bottlenecks."
+  },
+  {
+    "id": "w_0944",
+    "bangla": "নীতি",
+    "accepted": [
+      "policy",
+      "principle"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "The ministry formulated a child literacy policy."
+  },
+  {
+    "id": "w_0945",
+    "bangla": "সংস্কার",
+    "accepted": [
+      "reform"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Judicial reform expedites court hearings."
+  },
+  {
+    "id": "w_0946",
+    "bangla": "প্রতিষ্ঠান",
+    "accepted": [
+      "institution"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Universities are bastions of research."
+  },
+  {
+    "id": "w_0947",
+    "bangla": "স্বেচ্ছাসেবক",
+    "accepted": [
+      "volunteer"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Youth volunteers distributed emergency flood aid."
+  },
+  {
+    "id": "w_0948",
+    "bangla": "দান",
+    "accepted": [
+      "charity",
+      "donation"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Contribute generously to disaster relief charity."
+  },
+  {
+    "id": "w_0949",
+    "bangla": "মর্যাদা",
+    "accepted": [
+      "dignity",
+      "prestige"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Treat every occupation with equal dignity."
+  },
+  {
+    "id": "w_0950",
+    "bangla": "সম্মান",
+    "accepted": [
+      "respect",
+      "honor"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Honor veterans who served their country."
+  },
+  {
+    "id": "w_0951",
+    "bangla": "স্মরণীয়",
+    "accepted": [
+      "memorable",
+      "historic"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Independence Day is an unforgettable historic date."
+  },
+  {
+    "id": "w_0952",
+    "bangla": "ঐতিহাসিক",
+    "accepted": [
+      "historical"
+    ],
+    "level": 9,
+    "difficulty": "medium",
+    "example": "Archaeologists surveyed the historical monument."
+  },
+  {
+    "id": "w_0953",
+    "bangla": "ধর্মনিরপেক্ষতা",
+    "accepted": [
+      "secularism"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Secularism ensures equal religious freedom."
+  },
+  {
+    "id": "w_0954",
+    "bangla": "জাতীয়তাবাদ",
+    "accepted": [
+      "nationalism"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Civic nationalism emphasizes constitutional solidarity."
+  },
+  {
+    "id": "w_0955",
+    "bangla": "গণআন্দোলন",
+    "accepted": [
+      "mass movement"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "The 1969 mass movement catalyzed independence."
+  },
+  {
+    "id": "w_0956",
+    "bangla": "গণপ্রজাতন্ত্রী",
+    "accepted": [
+      "peoples republic"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "The official title is People's Republic of Bangladesh."
+  },
+  {
+    "id": "w_0957",
+    "bangla": "সাংবিধানিক",
+    "accepted": [
+      "constitutional"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Constitutional remedies protect fundamental rights."
+  },
+  {
+    "id": "w_0958",
+    "bangla": "স্বৈরাচার",
+    "accepted": [
+      "autocracy",
+      "dictatorship"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Democratic uprising dismantled the autocracy."
+  },
+  {
+    "id": "w_0959",
+    "bangla": "উপনিবেশ",
+    "accepted": [
+      "colony"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Subcontinental resistance ended foreign colonial rule."
+  },
+  {
+    "id": "w_0960",
+    "bangla": "সাম্রাজ্যবাদ",
+    "accepted": [
+      "imperialism"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Historians critique 19th-century mercantile imperialism."
+  },
+  {
+    "id": "w_0961",
+    "bangla": "বিশ্বায়ন",
+    "accepted": [
+      "globalization"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Economic globalization interconnected international shipping."
+  },
+  {
+    "id": "w_0962",
+    "bangla": "বহুসংস্কৃতিবাদ",
+    "accepted": [
+      "multiculturalism"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Urban societies flourish under vibrant multiculturalism."
+  },
+  {
+    "id": "w_0963",
+    "bangla": "মানবসম্পদ",
+    "accepted": [
+      "human resources"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Investing in youth skills builds human resources."
+  },
+  {
+    "id": "w_0964",
+    "bangla": "সুশাসন",
+    "accepted": [
+      "good governance"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Transparency and integrity define good governance."
+  },
+  {
+    "id": "w_0965",
+    "bangla": "জবাবদিহিতা",
+    "accepted": [
+      "accountability"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Public servants must maintain rigorous accountability."
+  },
+  {
+    "id": "w_0966",
+    "bangla": "স্বচ্ছতা",
+    "accepted": [
+      "transparency"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Open tendering ensures civic financial transparency."
+  },
+  {
+    "id": "w_0967",
+    "bangla": "জনকল্যাণ",
+    "accepted": [
+      "public welfare"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Universal healthcare underpins genuine public welfare."
+  },
+  {
+    "id": "w_0968",
+    "bangla": "আত্মমর্যাদা",
+    "accepted": [
+      "self-respect",
+      "self-esteem"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Self-respect begins with moral consistency."
+  },
+  {
+    "id": "w_0969",
+    "bangla": "দেশপ্রেম",
+    "accepted": [
+      "patriotism"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Civic patriotism means actively serving one's community."
+  },
+  {
+    "id": "w_0970",
+    "bangla": "ঐকিক",
+    "accepted": [
+      "unitary"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "The parliamentary system operates as a unitary government."
+  },
+  {
+    "id": "w_0971",
+    "bangla": "পররাষ্ট্রনীতি",
+    "accepted": [
+      "foreign policy"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Our foreign policy embraces friendship to all, malice to none."
+  },
+  {
+    "id": "w_0972",
+    "bangla": "উদ্বাস্তু",
+    "accepted": [
+      "refugee"
+    ],
+    "level": 9,
+    "difficulty": "hard",
+    "example": "Humanitarian agencies support displaced refugee families."
+  }
+]

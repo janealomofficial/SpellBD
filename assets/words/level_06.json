@@ -1,0 +1,740 @@
+[
+  {
+    "id": "w_0601",
+    "bangla": "গাড়ি",
+    "accepted": [
+      "car"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "A modern electric car runs quietly."
+  },
+  {
+    "id": "w_0602",
+    "bangla": "বাস",
+    "accepted": [
+      "bus"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Students take the school bus."
+  },
+  {
+    "id": "w_0603",
+    "bangla": "ট্রেন",
+    "accepted": [
+      "train"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The passenger train departed on time."
+  },
+  {
+    "id": "w_0604",
+    "bangla": "নৌকা",
+    "accepted": [
+      "boat"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The wooden boat crosses the river."
+  },
+  {
+    "id": "w_0605",
+    "bangla": "জাহাজ",
+    "accepted": [
+      "ship"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "A cargo ship sails the high seas."
+  },
+  {
+    "id": "w_0606",
+    "bangla": "বিমান",
+    "accepted": [
+      "airplane",
+      "plane"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The airplane soared into clouds."
+  },
+  {
+    "id": "w_0607",
+    "bangla": "সাইকেল",
+    "accepted": [
+      "bicycle",
+      "cycle"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Riding a bicycle is eco-friendly."
+  },
+  {
+    "id": "w_0608",
+    "bangla": "রিকশা",
+    "accepted": [
+      "rickshaw"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "A colorful rickshaw rolls down the lane."
+  },
+  {
+    "id": "w_0609",
+    "bangla": "বাজার",
+    "accepted": [
+      "market"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Fresh produce is sold at the market."
+  },
+  {
+    "id": "w_0610",
+    "bangla": "দোকান",
+    "accepted": [
+      "shop",
+      "store"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The corner store sells stationery."
+  },
+  {
+    "id": "w_0611",
+    "bangla": "টাকা",
+    "accepted": [
+      "money"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Save your money in a bank."
+  },
+  {
+    "id": "w_0612",
+    "bangla": "ব্যাংক",
+    "accepted": [
+      "bank"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Deposit savings securely in the bank."
+  },
+  {
+    "id": "w_0613",
+    "bangla": "ডাকঘর",
+    "accepted": [
+      "post office"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Mail the parcel at the post office."
+  },
+  {
+    "id": "w_0614",
+    "bangla": "চিঠি",
+    "accepted": [
+      "letter"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "She wrote a handwritten letter to her aunt."
+  },
+  {
+    "id": "w_0615",
+    "bangla": "ডাকটিকিট",
+    "accepted": [
+      "stamp"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Stick a postage stamp on the envelope."
+  },
+  {
+    "id": "w_0616",
+    "bangla": "পার্ক",
+    "accepted": [
+      "park"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Children play on swings in the park."
+  },
+  {
+    "id": "w_0617",
+    "bangla": "চিড়িয়াখানা",
+    "accepted": [
+      "zoo"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "We saw majestic giraffes at the zoo."
+  },
+  {
+    "id": "w_0618",
+    "bangla": "পুলিশ",
+    "accepted": [
+      "police"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The police maintain public order."
+  },
+  {
+    "id": "w_0619",
+    "bangla": "চোর",
+    "accepted": [
+      "thief"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The night guard caught the thief."
+  },
+  {
+    "id": "w_0620",
+    "bangla": "চালক",
+    "accepted": [
+      "driver"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The bus driver navigated carefully."
+  },
+  {
+    "id": "w_0621",
+    "bangla": "কৃষক",
+    "accepted": [
+      "farmer"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The farmer plows fertile soil."
+  },
+  {
+    "id": "w_0622",
+    "bangla": "জেলে",
+    "accepted": [
+      "fisherman"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The fisherman casts his broad net."
+  },
+  {
+    "id": "w_0623",
+    "bangla": "দর্জি",
+    "accepted": [
+      "tailor"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The tailor stitched a crisp cotton shirt."
+  },
+  {
+    "id": "w_0624",
+    "bangla": "কামার",
+    "accepted": [
+      "blacksmith"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The blacksmith forges iron tools."
+  },
+  {
+    "id": "w_0625",
+    "bangla": "কুমার",
+    "accepted": [
+      "potter"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The potter molds clay into graceful pots."
+  },
+  {
+    "id": "w_0626",
+    "bangla": "ছুতার",
+    "accepted": [
+      "carpenter"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The carpenter crafted a sturdy desk."
+  },
+  {
+    "id": "w_0627",
+    "bangla": "শ্রমিক",
+    "accepted": [
+      "worker",
+      "laborer"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Honest laborers build our cities."
+  },
+  {
+    "id": "w_0628",
+    "bangla": "ভবন",
+    "accepted": [
+      "building"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "A multistory building rose in town."
+  },
+  {
+    "id": "w_0629",
+    "bangla": "সেতু",
+    "accepted": [
+      "bridge"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "The Padma bridge connects regions."
+  },
+  {
+    "id": "w_0630",
+    "bangla": "স্টেশন",
+    "accepted": [
+      "station"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Passengers waited at the railway station."
+  },
+  {
+    "id": "w_0631",
+    "bangla": "বন্দর",
+    "accepted": [
+      "port",
+      "harbor"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Ships dock safely at the harbor."
+  },
+  {
+    "id": "w_0632",
+    "bangla": "বিমানবন্দর",
+    "accepted": [
+      "airport"
+    ],
+    "level": 6,
+    "difficulty": "easy",
+    "example": "Arrive early at the international airport."
+  },
+  {
+    "id": "w_0633",
+    "bangla": "যাত্রী",
+    "accepted": [
+      "passenger"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Every passenger wore a safety seatbelt."
+  },
+  {
+    "id": "w_0634",
+    "bangla": "ভাড়া",
+    "accepted": [
+      "fare",
+      "rent"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Pay the exact bus fare to the conductor."
+  },
+  {
+    "id": "w_0635",
+    "bangla": "টিকিট",
+    "accepted": [
+      "ticket"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Book your train ticket in advance."
+  },
+  {
+    "id": "w_0636",
+    "bangla": "ভ্রমণ",
+    "accepted": [
+      "journey",
+      "travel"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Their train journey was scenic and relaxing."
+  },
+  {
+    "id": "w_0637",
+    "bangla": "যানবাহন",
+    "accepted": [
+      "transport",
+      "vehicle"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Electric vehicles reduce carbon smoke."
+  },
+  {
+    "id": "w_0638",
+    "bangla": "যানজট",
+    "accepted": [
+      "traffic jam",
+      "congestion"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Heavy rain caused a downtown traffic jam."
+  },
+  {
+    "id": "w_0639",
+    "bangla": "ফুটপাত",
+    "accepted": [
+      "sidewalk",
+      "footpath"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Pedestrians should walk along the sidewalk."
+  },
+  {
+    "id": "w_0640",
+    "bangla": "পথচারী",
+    "accepted": [
+      "pedestrian"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Drivers must yield to every pedestrian."
+  },
+  {
+    "id": "w_0641",
+    "bangla": "সংকেত",
+    "accepted": [
+      "signal"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Stop when the traffic signal turns red."
+  },
+  {
+    "id": "w_0642",
+    "bangla": "চৌরাস্তা",
+    "accepted": [
+      "intersection",
+      "crossroads"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Turn left at the busy crossroads."
+  },
+  {
+    "id": "w_0643",
+    "bangla": "মহল্লা",
+    "accepted": [
+      "neighborhood"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Our neighborhood organizes clean-up drives."
+  },
+  {
+    "id": "w_0644",
+    "bangla": "নাগরিক",
+    "accepted": [
+      "citizen"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Every citizen enjoys constitutional liberties."
+  },
+  {
+    "id": "w_0645",
+    "bangla": "প্রকৌশলী",
+    "accepted": [
+      "engineer"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "The structural engineer surveyed the bridge."
+  },
+  {
+    "id": "w_0646",
+    "bangla": "স্থপতি",
+    "accepted": [
+      "architect"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "The talented architect drafted the museum."
+  },
+  {
+    "id": "w_0647",
+    "bangla": "আইনজীবী",
+    "accepted": [
+      "lawyer"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "The lawyer defended his client skillfully."
+  },
+  {
+    "id": "w_0648",
+    "bangla": "বিচারক",
+    "accepted": [
+      "judge"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "The impartial judge delivered the verdict."
+  },
+  {
+    "id": "w_0649",
+    "bangla": "সাংবাদিক",
+    "accepted": [
+      "journalist"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "The investigative journalist wrote the report."
+  },
+  {
+    "id": "w_0650",
+    "bangla": "ব্যবসায়ী",
+    "accepted": [
+      "merchant",
+      "businessman"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "The merchant traded in fine silk."
+  },
+  {
+    "id": "w_0651",
+    "bangla": "গ্রাহক",
+    "accepted": [
+      "customer",
+      "client"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Courteous service delights every customer."
+  },
+  {
+    "id": "w_0652",
+    "bangla": "কারখানা",
+    "accepted": [
+      "factory"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "The garment factory employs skilled weavers."
+  },
+  {
+    "id": "w_0653",
+    "bangla": "কর্মশালা",
+    "accepted": [
+      "workshop"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Mechanics repaired engines in the workshop."
+  },
+  {
+    "id": "w_0654",
+    "bangla": "বেতন",
+    "accepted": [
+      "salary",
+      "wage"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Workers receive their monthly salary."
+  },
+  {
+    "id": "w_0655",
+    "bangla": "পেশা",
+    "accepted": [
+      "profession",
+      "occupation"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Teaching is an honorable profession."
+  },
+  {
+    "id": "w_0656",
+    "bangla": "সহকর্মী",
+    "accepted": [
+      "colleague"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "She collaborated with her office colleague."
+  },
+  {
+    "id": "w_0657",
+    "bangla": "ছুটিপ্রাপ্ত",
+    "accepted": [
+      "retired"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "The retired professor authors history books."
+  },
+  {
+    "id": "w_0658",
+    "bangla": "নিরাপত্তা",
+    "accepted": [
+      "security",
+      "safety"
+    ],
+    "level": 6,
+    "difficulty": "medium",
+    "example": "Wear helmets for personal road safety."
+  },
+  {
+    "id": "w_0659",
+    "bangla": "নগরায়ণ",
+    "accepted": [
+      "urbanization"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Rapid urbanization demands smart public transport."
+  },
+  {
+    "id": "w_0660",
+    "bangla": "অবকাঠামো",
+    "accepted": [
+      "infrastructure"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Modern infrastructure fuels economic expansion."
+  },
+  {
+    "id": "w_0661",
+    "bangla": "যোগাযোগ",
+    "accepted": [
+      "communication"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Digital communication connects remote districts."
+  },
+  {
+    "id": "w_0662",
+    "bangla": "পৌরসভা",
+    "accepted": [
+      "municipality"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "The city municipality manages waste disposal."
+  },
+  {
+    "id": "w_0663",
+    "bangla": "প্রশাসন",
+    "accepted": [
+      "administration"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Efficient civic administration benefits citizens."
+  },
+  {
+    "id": "w_0664",
+    "bangla": "উদ্যোক্তা",
+    "accepted": [
+      "entrepreneur"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "The creative entrepreneur launched a clean-energy startup."
+  },
+  {
+    "id": "w_0665",
+    "bangla": "কর্মসংস্থান",
+    "accepted": [
+      "employment"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Skill training creates valuable rural employment."
+  },
+  {
+    "id": "w_0666",
+    "bangla": "পণ্যসামগ্রী",
+    "accepted": [
+      "merchandise",
+      "commodities"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Containers cargo diverse merchandise overseas."
+  },
+  {
+    "id": "w_0667",
+    "bangla": "রপ্তানি",
+    "accepted": [
+      "export"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Quality apparel forms a major national export."
+  },
+  {
+    "id": "w_0668",
+    "bangla": "আমদানি",
+    "accepted": [
+      "import"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "The port received an import of crude petroleum."
+  },
+  {
+    "id": "w_0669",
+    "bangla": "রাজস্ব",
+    "accepted": [
+      "revenue"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Tax revenue funds schools and hospitals."
+  },
+  {
+    "id": "w_0670",
+    "bangla": "বাণিজ্য",
+    "accepted": [
+      "commerce",
+      "trade"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Maritime trade connects international markets."
+  },
+  {
+    "id": "w_0671",
+    "bangla": "অর্থনীতি",
+    "accepted": [
+      "economy"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Small businesses energize the local economy."
+  },
+  {
+    "id": "w_0672",
+    "bangla": "টেকসই",
+    "accepted": [
+      "sustainable"
+    ],
+    "level": 6,
+    "difficulty": "hard",
+    "example": "Solar panels provide sustainable electric power."
+  }
+]

@@ -1,0 +1,733 @@
+[
+  {
+    "id": "w_0701",
+    "bangla": "মাটি",
+    "accepted": [
+      "soil",
+      "earth"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Fertile soil nurtures healthy crops."
+  },
+  {
+    "id": "w_0702",
+    "bangla": "পাথর",
+    "accepted": [
+      "stone",
+      "rock"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "The mason built a wall of gray stone."
+  },
+  {
+    "id": "w_0703",
+    "bangla": "বালি",
+    "accepted": [
+      "sand"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Children build castles in the soft sand."
+  },
+  {
+    "id": "w_0704",
+    "bangla": "লোহা",
+    "accepted": [
+      "iron"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Pillars of iron support the roof."
+  },
+  {
+    "id": "w_0705",
+    "bangla": "তামা",
+    "accepted": [
+      "copper"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Copper wire conducts electricity well."
+  },
+  {
+    "id": "w_0706",
+    "bangla": "সোনা",
+    "accepted": [
+      "gold"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "The jeweler polished a ring of gold."
+  },
+  {
+    "id": "w_0707",
+    "bangla": "রুপা",
+    "accepted": [
+      "silver"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "She wore bracelets made of shiny silver."
+  },
+  {
+    "id": "w_0708",
+    "bangla": "কাঠ",
+    "accepted": [
+      "wood"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "The sturdy dining table is crafted from wood."
+  },
+  {
+    "id": "w_0709",
+    "bangla": "কাঁচ",
+    "accepted": [
+      "glass"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Handle the delicate glass bottle carefully."
+  },
+  {
+    "id": "w_0710",
+    "bangla": "প্লাস্টিক",
+    "accepted": [
+      "plastic"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Reduce single-use plastic grocery bags."
+  },
+  {
+    "id": "w_0711",
+    "bangla": "রাবার",
+    "accepted": [
+      "rubber"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Car tires are made of durable rubber."
+  },
+  {
+    "id": "w_0712",
+    "bangla": "তুলা",
+    "accepted": [
+      "cotton"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Soft cotton shirts are comfortable in heat."
+  },
+  {
+    "id": "w_0713",
+    "bangla": "রেশম",
+    "accepted": [
+      "silk"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Rajshahi is renowned for luxurious silk."
+  },
+  {
+    "id": "w_0714",
+    "bangla": "পাট",
+    "accepted": [
+      "jute"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Golden jute fiber makes eco-friendly sacks."
+  },
+  {
+    "id": "w_0715",
+    "bangla": "কয়লা",
+    "accepted": [
+      "coal"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Black coal burned in the vintage hearth."
+  },
+  {
+    "id": "w_0716",
+    "bangla": "গ্যাস",
+    "accepted": [
+      "gas"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Natural gas fuels our kitchen stoves."
+  },
+  {
+    "id": "w_0717",
+    "bangla": "তাপ",
+    "accepted": [
+      "heat"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "The summer sun radiates intense heat."
+  },
+  {
+    "id": "w_0718",
+    "bangla": "ঠান্ডা",
+    "accepted": [
+      "cold"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Drink cool water when you feel thirsty."
+  },
+  {
+    "id": "w_0719",
+    "bangla": "বরফ",
+    "accepted": [
+      "ice"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Floating ice chilled the lemonade."
+  },
+  {
+    "id": "w_0720",
+    "bangla": "বাষ্প",
+    "accepted": [
+      "steam",
+      "vapor"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Hot steam rose from the kettle."
+  },
+  {
+    "id": "w_0721",
+    "bangla": "ধোঁয়া",
+    "accepted": [
+      "smoke"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Smoke curled upward from the chimney."
+  },
+  {
+    "id": "w_0722",
+    "bangla": "ধূলা",
+    "accepted": [
+      "dust"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Wipe the dust off your desk."
+  },
+  {
+    "id": "w_0723",
+    "bangla": "ছায়া",
+    "accepted": [
+      "shadow",
+      "shade"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Travelers rested in the cool shade."
+  },
+  {
+    "id": "w_0724",
+    "bangla": "শব্দতরঙ্গ",
+    "accepted": [
+      "sound"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Sound travels through air waves."
+  },
+  {
+    "id": "w_0725",
+    "bangla": "গতি",
+    "accepted": [
+      "speed",
+      "motion"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "The cheetah runs at incredible speed."
+  },
+  {
+    "id": "w_0726",
+    "bangla": "ওজন",
+    "accepted": [
+      "weight"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Check the weight of your travel luggage."
+  },
+  {
+    "id": "w_0727",
+    "bangla": "উচ্চতা",
+    "accepted": [
+      "height"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Measure the height of the young sapling."
+  },
+  {
+    "id": "w_0728",
+    "bangla": "দৈর্ঘ্য",
+    "accepted": [
+      "length"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "The length of the table is five feet."
+  },
+  {
+    "id": "w_0729",
+    "bangla": "প্রস্থ",
+    "accepted": [
+      "width"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Measure the width of the wooden doorway."
+  },
+  {
+    "id": "w_0730",
+    "bangla": "গভীরতা",
+    "accepted": [
+      "depth"
+    ],
+    "level": 7,
+    "difficulty": "easy",
+    "example": "Check the depth of water before swimming."
+  },
+  {
+    "id": "w_0731",
+    "bangla": "মহাদেশ",
+    "accepted": [
+      "continent"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Asia is the largest populated continent."
+  },
+  {
+    "id": "w_0732",
+    "bangla": "মহাসাগর",
+    "accepted": [
+      "ocean"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "The Pacific is the deepest ocean on Earth."
+  },
+  {
+    "id": "w_0733",
+    "bangla": "উপদ্বীপ",
+    "accepted": [
+      "peninsula"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "The Arabian landmass forms a vast peninsula."
+  },
+  {
+    "id": "w_0734",
+    "bangla": "হ্রদ",
+    "accepted": [
+      "lake"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Kaptai is a scenic man-made lake."
+  },
+  {
+    "id": "w_0735",
+    "bangla": "জলাভূমি",
+    "accepted": [
+      "wetland",
+      "marsh"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Wetlands filter groundwater and protect wildlife."
+  },
+  {
+    "id": "w_0736",
+    "bangla": "বনভূমি",
+    "accepted": [
+      "forestland"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Conserve natural forestland from encroachment."
+  },
+  {
+    "id": "w_0737",
+    "bangla": "চাষাবাদ",
+    "accepted": [
+      "agriculture",
+      "farming"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Modern agriculture employs drip irrigation."
+  },
+  {
+    "id": "w_0738",
+    "bangla": "সেচ",
+    "accepted": [
+      "irrigation"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Canals supply vital irrigation to paddy fields."
+  },
+  {
+    "id": "w_0739",
+    "bangla": "সার",
+    "accepted": [
+      "fertilizer"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Organic compost serves as natural fertilizer."
+  },
+  {
+    "id": "w_0740",
+    "bangla": "কীটপতঙ্গ",
+    "accepted": [
+      "insects",
+      "pests"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Ladybugs consume harmful agricultural pests."
+  },
+  {
+    "id": "w_0741",
+    "bangla": "দূষণ",
+    "accepted": [
+      "pollution"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Industrial waste causes water pollution."
+  },
+  {
+    "id": "w_0742",
+    "bangla": "বর্জ্য",
+    "accepted": [
+      "waste"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Recycle domestic waste into organic compost."
+  },
+  {
+    "id": "w_0743",
+    "bangla": "পুনর্ব্যবহার",
+    "accepted": [
+      "recycle",
+      "reuse"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Reuse cardboard boxes to reduce rubbish."
+  },
+  {
+    "id": "w_0744",
+    "bangla": "জ্বালানি",
+    "accepted": [
+      "fuel"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Solar power replaces polluting fossil fuel."
+  },
+  {
+    "id": "w_0745",
+    "bangla": "শক্তি",
+    "accepted": [
+      "energy",
+      "power"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Wind turbines generate renewable energy."
+  },
+  {
+    "id": "w_0746",
+    "bangla": "সৌরশক্তি",
+    "accepted": [
+      "solar energy"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Solar energy powers rural home lanterns."
+  },
+  {
+    "id": "w_0747",
+    "bangla": "বায়ুমণ্ডল",
+    "accepted": [
+      "atmosphere"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "The ozone layer shields our atmosphere."
+  },
+  {
+    "id": "w_0748",
+    "bangla": "মহাকর্ষ",
+    "accepted": [
+      "gravity"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Earth's gravity holds objects firmly grounded."
+  },
+  {
+    "id": "w_0749",
+    "bangla": "চৌম্বক",
+    "accepted": [
+      "magnetic"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Compass needles align with magnetic poles."
+  },
+  {
+    "id": "w_0750",
+    "bangla": "পরমাণু",
+    "accepted": [
+      "atom"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Every material substance is composed of atoms."
+  },
+  {
+    "id": "w_0751",
+    "bangla": "অণু",
+    "accepted": [
+      "molecule"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Water is formed by hydrogen and oxygen molecules."
+  },
+  {
+    "id": "w_0752",
+    "bangla": "পদার্থ",
+    "accepted": [
+      "matter",
+      "substance"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Solid, liquid, and gas are states of matter."
+  },
+  {
+    "id": "w_0753",
+    "bangla": "তরল",
+    "accepted": [
+      "liquid"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Pure water is a transparent liquid."
+  },
+  {
+    "id": "w_0754",
+    "bangla": "কঠিন",
+    "accepted": [
+      "solid"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Granite rock is an extremely solid stone."
+  },
+  {
+    "id": "w_0755",
+    "bangla": "বায়বীয়",
+    "accepted": [
+      "gaseous"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Steam represents water in its gaseous state."
+  },
+  {
+    "id": "w_0756",
+    "bangla": "রাসায়নিক",
+    "accepted": [
+      "chemical"
+    ],
+    "level": 7,
+    "difficulty": "medium",
+    "example": "Safe water testing avoids chemical reagents."
+  },
+  {
+    "id": "w_0757",
+    "bangla": "ভূ-প্রকৃতি",
+    "accepted": [
+      "topography"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Hilly topography shapes terrace cultivation."
+  },
+  {
+    "id": "w_0758",
+    "bangla": "জলবিজ্ঞান",
+    "accepted": [
+      "hydrology"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Hydrology examines the movement of groundwater."
+  },
+  {
+    "id": "w_0759",
+    "bangla": "ভূতত্ত্ব",
+    "accepted": [
+      "geology"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Geology explores the formation of crustal strata."
+  },
+  {
+    "id": "w_0760",
+    "bangla": "মরুকরণ",
+    "accepted": [
+      "desertification"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Reforestation combats spreading desertification."
+  },
+  {
+    "id": "w_0761",
+    "bangla": "বন উজাড়",
+    "accepted": [
+      "deforestation"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Halting deforestation protects indigenous habitats."
+  },
+  {
+    "id": "w_0762",
+    "bangla": "ক্ষয়সাধন",
+    "accepted": [
+      "erosion"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Riverbank erosion threatens riparian homesteads."
+  },
+  {
+    "id": "w_0763",
+    "bangla": "বন্যা নিয়ন্ত্রণ",
+    "accepted": [
+      "flood control"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Embankments provide crucial flood control."
+  },
+  {
+    "id": "w_0764",
+    "bangla": "বায়ুমণ্ডলীয়",
+    "accepted": [
+      "atmospheric"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Barometers record shifting atmospheric pressure."
+  },
+  {
+    "id": "w_0765",
+    "bangla": "নবায়নযোগ্য",
+    "accepted": [
+      "renewable"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Renewable energy drives the green transition."
+  },
+  {
+    "id": "w_0766",
+    "bangla": "অনবায়নযোগ্য",
+    "accepted": [
+      "nonrenewable"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Petroleum remains a finite nonrenewable asset."
+  },
+  {
+    "id": "w_0767",
+    "bangla": "কার্বন নিঃসরণ",
+    "accepted": [
+      "carbon emission"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Reforestation counterbalances carbon emission."
+  },
+  {
+    "id": "w_0768",
+    "bangla": "গ্রিনহাউস প্রভাব",
+    "accepted": [
+      "greenhouse effect"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Trapped heat causes the greenhouse effect."
+  },
+  {
+    "id": "w_0769",
+    "bangla": "ওজোন স্তর",
+    "accepted": [
+      "ozone layer"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Aerosol curbs restored the stratospheric ozone layer."
+  },
+  {
+    "id": "w_0770",
+    "bangla": "বজ্রনিনাদ",
+    "accepted": [
+      "thunderclap"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "A deafening thunderclap echoed over the hills."
+  },
+  {
+    "id": "w_0771",
+    "bangla": "প্রাকৃতিক সম্পদ",
+    "accepted": [
+      "natural resources"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Manage freshwater as a precious natural resource."
+  },
+  {
+    "id": "w_0772",
+    "bangla": "ভূগর্ভস্থ পানি",
+    "accepted": [
+      "groundwater"
+    ],
+    "level": 7,
+    "difficulty": "hard",
+    "example": "Over-extraction depletes valuable groundwater reserves."
+  }
+]

@@ -1,0 +1,740 @@
+[
+  {
+    "id": "w_0401",
+    "bangla": "রুটি",
+    "accepted": [
+      "bread",
+      "roti"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "I eat warm bread for breakfast."
+  },
+  {
+    "id": "w_0402",
+    "bangla": "ডিম",
+    "accepted": [
+      "egg"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "A boiled egg provides good protein."
+  },
+  {
+    "id": "w_0403",
+    "bangla": "মাংস",
+    "accepted": [
+      "meat"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Chicken is a popular meat."
+  },
+  {
+    "id": "w_0404",
+    "bangla": "সবজি",
+    "accepted": [
+      "vegetable"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Eat fresh green vegetables daily."
+  },
+  {
+    "id": "w_0405",
+    "bangla": "লবণ",
+    "accepted": [
+      "salt"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Add a pinch of white salt."
+  },
+  {
+    "id": "w_0406",
+    "bangla": "চিনি",
+    "accepted": [
+      "sugar"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Do not consume too much sugar."
+  },
+  {
+    "id": "w_0407",
+    "bangla": "তেল",
+    "accepted": [
+      "oil"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Cook vegetables in olive oil."
+  },
+  {
+    "id": "w_0408",
+    "bangla": "মাখন",
+    "accepted": [
+      "butter"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Spread creamy butter on toast."
+  },
+  {
+    "id": "w_0409",
+    "bangla": "পনির",
+    "accepted": [
+      "cheese"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Melted cheese tastes delicious."
+  },
+  {
+    "id": "w_0410",
+    "bangla": "মধু",
+    "accepted": [
+      "honey"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Honey is sweet and soothing."
+  },
+  {
+    "id": "w_0411",
+    "bangla": "আম",
+    "accepted": [
+      "mango"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Ripe mangoes smell fragrant."
+  },
+  {
+    "id": "w_0412",
+    "bangla": "কলা",
+    "accepted": [
+      "banana"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "A yellow banana is full of potassium."
+  },
+  {
+    "id": "w_0413",
+    "bangla": "আপেল",
+    "accepted": [
+      "apple"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "An apple a day keeps doctors away."
+  },
+  {
+    "id": "w_0414",
+    "bangla": "কমলা",
+    "accepted": [
+      "orange"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Peel this juicy sweet orange."
+  },
+  {
+    "id": "w_0415",
+    "bangla": "আঙ্গুর",
+    "accepted": [
+      "grape"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Sweet purple grapes grow in bunches."
+  },
+  {
+    "id": "w_0416",
+    "bangla": "পেঁপে",
+    "accepted": [
+      "papaya"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Green papaya makes wholesome curry."
+  },
+  {
+    "id": "w_0417",
+    "bangla": "পেয়ারা",
+    "accepted": [
+      "guava"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Crisp guava contains vitamin C."
+  },
+  {
+    "id": "w_0418",
+    "bangla": "কাঁঠাল",
+    "accepted": [
+      "jackfruit"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Jackfruit is our national fruit."
+  },
+  {
+    "id": "w_0419",
+    "bangla": "তরমুজ",
+    "accepted": [
+      "watermelon"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Cold watermelon refreshes in summer."
+  },
+  {
+    "id": "w_0420",
+    "bangla": "লেবু",
+    "accepted": [
+      "lemon",
+      "lime"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Squeeze fresh lemon into water."
+  },
+  {
+    "id": "w_0421",
+    "bangla": "আলু",
+    "accepted": [
+      "potato"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Mashed potato is hearty comfort food."
+  },
+  {
+    "id": "w_0422",
+    "bangla": "টমেটো",
+    "accepted": [
+      "tomato"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Red tomatoes enhance fresh salads."
+  },
+  {
+    "id": "w_0423",
+    "bangla": "পেঁয়াজ",
+    "accepted": [
+      "onion"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Chopped onion adds aroma to curries."
+  },
+  {
+    "id": "w_0424",
+    "bangla": "রসুন",
+    "accepted": [
+      "garlic"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Garlic has healthy natural qualities."
+  },
+  {
+    "id": "w_0425",
+    "bangla": "আদা",
+    "accepted": [
+      "ginger"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Hot ginger tea relieves colds."
+  },
+  {
+    "id": "w_0426",
+    "bangla": "মরিচ",
+    "accepted": [
+      "chili",
+      "pepper"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Green chili adds spicy heat."
+  },
+  {
+    "id": "w_0427",
+    "bangla": "গাজর",
+    "accepted": [
+      "carrot"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Crunchy orange carrots aid eyesight."
+  },
+  {
+    "id": "w_0428",
+    "bangla": "শসা",
+    "accepted": [
+      "cucumber"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Cool cucumber slices are refreshing."
+  },
+  {
+    "id": "w_0429",
+    "bangla": "বাটি",
+    "accepted": [
+      "bowl"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Pour soup into the ceramic bowl."
+  },
+  {
+    "id": "w_0430",
+    "bangla": "প্লেট",
+    "accepted": [
+      "plate"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Serve dinner on a clean plate."
+  },
+  {
+    "id": "w_0431",
+    "bangla": "চামচ",
+    "accepted": [
+      "spoon"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Stir your tea with a spoon."
+  },
+  {
+    "id": "w_0432",
+    "bangla": "কাটাচামচ",
+    "accepted": [
+      "fork"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Eat salad with a fork."
+  },
+  {
+    "id": "w_0433",
+    "bangla": "ছুরি",
+    "accepted": [
+      "knife"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Cut bread with a kitchen knife."
+  },
+  {
+    "id": "w_0434",
+    "bangla": "গ্লাস",
+    "accepted": [
+      "glass"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Drink a glass of cold water."
+  },
+  {
+    "id": "w_0435",
+    "bangla": "কাপ",
+    "accepted": [
+      "cup"
+    ],
+    "level": 4,
+    "difficulty": "easy",
+    "example": "Mother drinks from a porcelain cup."
+  },
+  {
+    "id": "w_0436",
+    "bangla": "রান্নাঘর",
+    "accepted": [
+      "kitchen"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "A delicious aroma wafted from the kitchen."
+  },
+  {
+    "id": "w_0437",
+    "bangla": "ভোজ",
+    "accepted": [
+      "feast",
+      "banquet"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Wedding guests enjoyed a royal feast."
+  },
+  {
+    "id": "w_0438",
+    "bangla": "নাস্তা",
+    "accepted": [
+      "breakfast",
+      "snack"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Healthy breakfast fuels your morning."
+  },
+  {
+    "id": "w_0439",
+    "bangla": "দুপুরের খাবার",
+    "accepted": [
+      "lunch"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "We gathered together for lunch."
+  },
+  {
+    "id": "w_0440",
+    "bangla": "রাতের খাবার",
+    "accepted": [
+      "dinner",
+      "supper"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Dinner was served promptly at eight."
+  },
+  {
+    "id": "w_0441",
+    "bangla": "ক্ষুধা",
+    "accepted": [
+      "hunger",
+      "appetite"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Outdoor play sharpens a healthy appetite."
+  },
+  {
+    "id": "w_0442",
+    "bangla": "তৃষ্ণা",
+    "accepted": [
+      "thirst"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Quench your thirst with pure water."
+  },
+  {
+    "id": "w_0443",
+    "bangla": "স্বাদ",
+    "accepted": [
+      "taste",
+      "flavor"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "This spice adds authentic flavor."
+  },
+  {
+    "id": "w_0444",
+    "bangla": "মিষ্টি",
+    "accepted": [
+      "sweet"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Bengali sweets are renowned worldwide."
+  },
+  {
+    "id": "w_0445",
+    "bangla": "টক",
+    "accepted": [
+      "sour"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Green tamarind has a sharp sour taste."
+  },
+  {
+    "id": "w_0446",
+    "bangla": "ঝাল",
+    "accepted": [
+      "spicy",
+      "hot"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "This traditional curry is delightfully spicy."
+  },
+  {
+    "id": "w_0447",
+    "bangla": "তেতো",
+    "accepted": [
+      "bitter"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Bitter gourd possesses wholesome benefits."
+  },
+  {
+    "id": "w_0448",
+    "bangla": "সুস্বাদু",
+    "accepted": [
+      "delicious",
+      "tasty"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Grandmother baked delicious pastries."
+  },
+  {
+    "id": "w_0449",
+    "bangla": "তাজা",
+    "accepted": [
+      "fresh"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Purchase fresh greens from the market."
+  },
+  {
+    "id": "w_0450",
+    "bangla": "বাসি",
+    "accepted": [
+      "stale"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Never consume stale leftover meals."
+  },
+  {
+    "id": "w_0451",
+    "bangla": "পাকা",
+    "accepted": [
+      "ripe"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Pick only ripe golden papayas."
+  },
+  {
+    "id": "w_0452",
+    "bangla": "কাঁচা",
+    "accepted": [
+      "raw",
+      "unripe"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Raw vegetables make crunchy salads."
+  },
+  {
+    "id": "w_0453",
+    "bangla": "সিদ্ধ",
+    "accepted": [
+      "boiled"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Eat boiled eggs for breakfast."
+  },
+  {
+    "id": "w_0454",
+    "bangla": "ভাজা",
+    "accepted": [
+      "fried"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Crisp fried fish is served warm."
+  },
+  {
+    "id": "w_0455",
+    "bangla": "মসলা",
+    "accepted": [
+      "spice"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Cardamom is a prized aromatic spice."
+  },
+  {
+    "id": "w_0456",
+    "bangla": "দারুচিনি",
+    "accepted": [
+      "cinnamon"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Add a stick of fragrant cinnamon."
+  },
+  {
+    "id": "w_0457",
+    "bangla": "লবঙ্গ",
+    "accepted": [
+      "clove"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Cloves lend distinctive warmth to pilaf."
+  },
+  {
+    "id": "w_0458",
+    "bangla": "এলাচ",
+    "accepted": [
+      "cardamom"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Cardamom elevates traditional puddings."
+  },
+  {
+    "id": "w_0459",
+    "bangla": "হলুদ গুঁড়া",
+    "accepted": [
+      "turmeric"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Turmeric gives curry its golden hue."
+  },
+  {
+    "id": "w_0460",
+    "bangla": "জিরা",
+    "accepted": [
+      "cumin"
+    ],
+    "level": 4,
+    "difficulty": "medium",
+    "example": "Roasted cumin seeds smell wonderful."
+  },
+  {
+    "id": "w_0461",
+    "bangla": "পুষ্টি",
+    "accepted": [
+      "nutrition"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Balanced nutrition supports adolescent growth."
+  },
+  {
+    "id": "w_0462",
+    "bangla": "পুষ্টিকর",
+    "accepted": [
+      "nutritious",
+      "nourishing"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Almonds and milk are highly nutritious."
+  },
+  {
+    "id": "w_0463",
+    "bangla": "খাদ্যাভ্যাস",
+    "accepted": [
+      "diet",
+      "food habit"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Maintain a balanced dietary lifestyle."
+  },
+  {
+    "id": "w_0464",
+    "bangla": "পরিপাক",
+    "accepted": [
+      "digestion"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Fiber-rich food promotes smooth digestion."
+  },
+  {
+    "id": "w_0465",
+    "bangla": "সুগন্ধি",
+    "accepted": [
+      "aromatic",
+      "fragrant"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Basmati rice is celebrated for its aromatic grains."
+  },
+  {
+    "id": "w_0466",
+    "bangla": "ভেজালহীন",
+    "accepted": [
+      "unadulterated",
+      "pure"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Seek unadulterated cold-pressed mustard oil."
+  },
+  {
+    "id": "w_0467",
+    "bangla": "ঐতিহ্যবাহী খাবার",
+    "accepted": [
+      "cuisine"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Bengali cuisine showcases diverse delicacies."
+  },
+  {
+    "id": "w_0468",
+    "bangla": "উপাদান",
+    "accepted": [
+      "ingredient"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Fresh ginger is a key ingredient."
+  },
+  {
+    "id": "w_0469",
+    "bangla": "স্বাদবর্ধক",
+    "accepted": [
+      "condiment",
+      "seasoning"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Mustard paste is a classic condiment."
+  },
+  {
+    "id": "w_0470",
+    "bangla": "সংরক্ষণাগার",
+    "accepted": [
+      "pantry",
+      "storehouse"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Grains are stocked safely in the pantry."
+  },
+  {
+    "id": "w_0471",
+    "bangla": "অতিভোজন",
+    "accepted": [
+      "overeating",
+      "gluttony"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Avoid overeating during evening banquets."
+  },
+  {
+    "id": "w_0472",
+    "bangla": "পরিমিতিবোধ",
+    "accepted": [
+      "moderation"
+    ],
+    "level": 4,
+    "difficulty": "hard",
+    "example": "Practice moderation in consuming sweets."
+  }
+]

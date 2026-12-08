@@ -1,0 +1,745 @@
+[
+  {
+    "id": "w_0801",
+    "bangla": "কম্পিউটার",
+    "accepted": [
+      "computer"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "I type assignments on my computer."
+  },
+  {
+    "id": "w_0802",
+    "bangla": "ফোন",
+    "accepted": [
+      "phone",
+      "mobile"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "She answered a call on her mobile phone."
+  },
+  {
+    "id": "w_0803",
+    "bangla": "টিভি",
+    "accepted": [
+      "television",
+      "tv"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "We watched the evening news on TV."
+  },
+  {
+    "id": "w_0804",
+    "bangla": "রেডিও",
+    "accepted": [
+      "radio"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Grandfather tunes in to cricket on the radio."
+  },
+  {
+    "id": "w_0805",
+    "bangla": "ক্যামেরা",
+    "accepted": [
+      "camera"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "He snapped a portrait with his digital camera."
+  },
+  {
+    "id": "w_0806",
+    "bangla": "ছবি তোলা",
+    "accepted": [
+      "photograph"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "She framed a colorful landscape photograph."
+  },
+  {
+    "id": "w_0807",
+    "bangla": "গান",
+    "accepted": [
+      "song",
+      "music"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Folk music stirs deep emotions."
+  },
+  {
+    "id": "w_0808",
+    "bangla": "নাচ",
+    "accepted": [
+      "dance"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Dancers performed a graceful classical dance."
+  },
+  {
+    "id": "w_0809",
+    "bangla": "নাটক",
+    "accepted": [
+      "drama",
+      "play"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "The students staged a historical drama."
+  },
+  {
+    "id": "w_0810",
+    "bangla": "সিনেমা",
+    "accepted": [
+      "cinema",
+      "movie"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "We enjoyed an inspiring documentary movie."
+  },
+  {
+    "id": "w_0811",
+    "bangla": "খেলাধুলা",
+    "accepted": [
+      "sports"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Participating in sports develops stamina."
+  },
+  {
+    "id": "w_0812",
+    "bangla": "ফুটবল",
+    "accepted": [
+      "football",
+      "soccer"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Boys kicked a football across the turf."
+  },
+  {
+    "id": "w_0813",
+    "bangla": "ক্রিকেট",
+    "accepted": [
+      "cricket"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Cricket is immensely popular in Bangladesh."
+  },
+  {
+    "id": "w_0814",
+    "bangla": "দৌড়",
+    "accepted": [
+      "race",
+      "running"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "He sprinted across the track in the 100m race."
+  },
+  {
+    "id": "w_0815",
+    "bangla": "সাঁতার",
+    "accepted": [
+      "swim",
+      "swimming"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Swimming is wonderful all-body exercise."
+  },
+  {
+    "id": "w_0816",
+    "bangla": "বল",
+    "accepted": [
+      "ball"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Throw the red ball to your teammate."
+  },
+  {
+    "id": "w_0817",
+    "bangla": "ব্যাট",
+    "accepted": [
+      "bat"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "He swung his wooden cricket bat."
+  },
+  {
+    "id": "w_0818",
+    "bangla": "নেট",
+    "accepted": [
+      "net"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "The volleyball cleared the high net."
+  },
+  {
+    "id": "w_0819",
+    "bangla": "গোল",
+    "accepted": [
+      "goal"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "The striker scored a stunning winning goal."
+  },
+  {
+    "id": "w_0820",
+    "bangla": "জয়",
+    "accepted": [
+      "victory",
+      "win"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Celebrations erupted following the team's victory."
+  },
+  {
+    "id": "w_0821",
+    "bangla": "পরাজয়",
+    "accepted": [
+      "defeat",
+      "loss"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Take defeat graciously and strive harder."
+  },
+  {
+    "id": "w_0822",
+    "bangla": "দল",
+    "accepted": [
+      "team"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Our cricket team practices diligently."
+  },
+  {
+    "id": "w_0823",
+    "bangla": "অধিনায়ক",
+    "accepted": [
+      "captain"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "The team captain led by example."
+  },
+  {
+    "id": "w_0824",
+    "bangla": "খেলোয়াড়",
+    "accepted": [
+      "player"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Every player gave their finest performance."
+  },
+  {
+    "id": "w_0825",
+    "bangla": "মাঠ",
+    "accepted": [
+      "field",
+      "ground"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Fans filled the sports ground early."
+  },
+  {
+    "id": "w_0826",
+    "bangla": "বাঁশি",
+    "accepted": [
+      "whistle",
+      "flute"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "The referee blew his silver whistle."
+  },
+  {
+    "id": "w_0827",
+    "bangla": "পদক",
+    "accepted": [
+      "medal"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "She proudly received a shining gold medal."
+  },
+  {
+    "id": "w_0828",
+    "bangla": "ট্রফি",
+    "accepted": [
+      "trophy"
+    ],
+    "level": 8,
+    "difficulty": "easy",
+    "example": "Champions hoisted the golden championship trophy."
+  },
+  {
+    "id": "w_0829",
+    "bangla": "ইন্টারনেট",
+    "accepted": [
+      "internet"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "The internet connects learners globally."
+  },
+  {
+    "id": "w_0830",
+    "bangla": "ওয়েবসাইট",
+    "accepted": [
+      "website"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Browse the official educational website."
+  },
+  {
+    "id": "w_0831",
+    "bangla": "ইমেইল",
+    "accepted": [
+      "email"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Send the completed project via email."
+  },
+  {
+    "id": "w_0832",
+    "bangla": "বার্তা",
+    "accepted": [
+      "message"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "I sent a congratulatory text message."
+  },
+  {
+    "id": "w_0833",
+    "bangla": "সফটওয়্যার",
+    "accepted": [
+      "software"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Install the updated antivirus software."
+  },
+  {
+    "id": "w_0834",
+    "bangla": "হার্ডওয়্যার",
+    "accepted": [
+      "hardware"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Keep internal computer hardware free of dust."
+  },
+  {
+    "id": "w_0835",
+    "bangla": "কিবোর্ড",
+    "accepted": [
+      "keyboard"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Type accurately without staring at the keyboard."
+  },
+  {
+    "id": "w_0836",
+    "bangla": "মাউস",
+    "accepted": [
+      "mouse"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Click the left mouse button to select."
+  },
+  {
+    "id": "w_0837",
+    "bangla": "পর্দা",
+    "accepted": [
+      "screen",
+      "display"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Adjust screen brightness to protect your eyes."
+  },
+  {
+    "id": "w_0838",
+    "bangla": "ব্যাটারি",
+    "accepted": [
+      "battery"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Recharge your tablet battery overnight."
+  },
+  {
+    "id": "w_0839",
+    "bangla": "তার",
+    "accepted": [
+      "wire",
+      "cable"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Plug the charging cable into the wall socket."
+  },
+  {
+    "id": "w_0840",
+    "bangla": "যন্ত্রপাতি",
+    "accepted": [
+      "apparatus",
+      "equipment"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Gymnasts checked their safety apparatus."
+  },
+  {
+    "id": "w_0841",
+    "bangla": "চিত্রশিল্প",
+    "accepted": [
+      "painting",
+      "fine arts"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "The museum preserves classical oil painting."
+  },
+  {
+    "id": "w_0842",
+    "bangla": "ভাস্কর্য",
+    "accepted": [
+      "sculpture"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "A marble sculpture stood in the plaza."
+  },
+  {
+    "id": "w_0843",
+    "bangla": "শিল্পী",
+    "accepted": [
+      "artist"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "The artist blended colors on his wooden palette."
+  },
+  {
+    "id": "w_0844",
+    "bangla": "গায়ক",
+    "accepted": [
+      "singer",
+      "vocalist"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "The vocalist sang a melodious anthem."
+  },
+  {
+    "id": "w_0845",
+    "bangla": "সুরকার",
+    "accepted": [
+      "composer"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "The composer orchestrated a moving symphony."
+  },
+  {
+    "id": "w_0846",
+    "bangla": "বাদ্যযন্ত্র",
+    "accepted": [
+      "instrument"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "A violin is a classical stringed instrument."
+  },
+  {
+    "id": "w_0847",
+    "bangla": "তাল",
+    "accepted": [
+      "rhythm",
+      "tempo"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Dancers keep in step with the fast rhythm."
+  },
+  {
+    "id": "w_0848",
+    "bangla": "সুর",
+    "accepted": [
+      "melody",
+      "tune"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "A gentle flute melody floated in the air."
+  },
+  {
+    "id": "w_0849",
+    "bangla": "রেফারি",
+    "accepted": [
+      "referee"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "The impartial referee enforced fair match rules."
+  },
+  {
+    "id": "w_0850",
+    "bangla": "কোচ",
+    "accepted": [
+      "coach"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "The coach diagrammed tactical plays on the board."
+  },
+  {
+    "id": "w_0851",
+    "bangla": "ব্যায়ামাগার",
+    "accepted": [
+      "gymnasium",
+      "gym"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Athletes train indoors at the modern gymnasium."
+  },
+  {
+    "id": "w_0852",
+    "bangla": "স্টেডিয়াম",
+    "accepted": [
+      "stadium"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Fifty thousand spectators cheered in the stadium."
+  },
+  {
+    "id": "w_0853",
+    "bangla": "টুর্নামেন্ট",
+    "accepted": [
+      "tournament"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "Schools compete in the national chess tournament."
+  },
+  {
+    "id": "w_0854",
+    "bangla": "চ্যাম্পিয়ন",
+    "accepted": [
+      "champion"
+    ],
+    "level": 8,
+    "difficulty": "medium",
+    "example": "The victorious champion held up the trophy."
+  },
+  {
+    "id": "w_0855",
+    "bangla": "কৃত্রিম বুদ্ধিমত্তা",
+    "accepted": [
+      "artificial intelligence",
+      "ai"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Artificial intelligence assists data analysis."
+  },
+  {
+    "id": "w_0856",
+    "bangla": "তথ্যপ্রযুক্তি",
+    "accepted": [
+      "information technology"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Careers in information technology are thriving."
+  },
+  {
+    "id": "w_0857",
+    "bangla": "দূরযোগাযোগ",
+    "accepted": [
+      "telecommunication"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Satellite links advance regional telecommunication."
+  },
+  {
+    "id": "w_0858",
+    "bangla": "সাইবার নিরাপত্তা",
+    "accepted": [
+      "cybersecurity"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Robust passwords reinforce personal cybersecurity."
+  },
+  {
+    "id": "w_0859",
+    "bangla": "প্রোগ্রামিং",
+    "accepted": [
+      "programming",
+      "coding"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Learning computer programming sharpens logical thought."
+  },
+  {
+    "id": "w_0860",
+    "bangla": "অ্যালগরিদম",
+    "accepted": [
+      "algorithm"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "A sorting algorithm organizes items efficiently."
+  },
+  {
+    "id": "w_0861",
+    "bangla": "তথ্যভাণ্ডার",
+    "accepted": [
+      "database"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Student records are archived in a secure database."
+  },
+  {
+    "id": "w_0862",
+    "bangla": "ডিজিটালাইজেশন",
+    "accepted": [
+      "digitalization"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Digitalization streamlines public administrative services."
+  },
+  {
+    "id": "w_0863",
+    "bangla": "সম্প্রচার",
+    "accepted": [
+      "broadcasting"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "National radio broadcasting covers remote areas."
+  },
+  {
+    "id": "w_0864",
+    "bangla": "চলচ্চিত্রশিল্প",
+    "accepted": [
+      "cinematography"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Creative cinematography elevated the indie film."
+  },
+  {
+    "id": "w_0865",
+    "bangla": "সুরলহরী",
+    "accepted": [
+      "symphony"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "The orchestra performed a classical symphony."
+  },
+  {
+    "id": "w_0866",
+    "bangla": "কোরিওগ্রাফি",
+    "accepted": [
+      "choreography"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Dancers rehearsed intricate modern choreography."
+  },
+  {
+    "id": "w_0867",
+    "bangla": "নৈপুণ্য",
+    "accepted": [
+      "finesse",
+      "dexterity"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "The gymnast completed her routine with finesse."
+  },
+  {
+    "id": "w_0868",
+    "bangla": "ক্রীড়াশৈলী",
+    "accepted": [
+      "sportsmanship"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Displaying respectful sportsmanship dignifies athletes."
+  },
+  {
+    "id": "w_0869",
+    "bangla": "অ্যাথলেটিক্স",
+    "accepted": [
+      "athletics"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Track events showcase explosive power in athletics."
+  },
+  {
+    "id": "w_0870",
+    "bangla": "ড্রিবলিং",
+    "accepted": [
+      "dribbling"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Nimble dribbling helped the forward evade defenders."
+  },
+  {
+    "id": "w_0871",
+    "bangla": "রেকর্ড ভঙ্গকারী",
+    "accepted": [
+      "record-breaking"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "The sprinter set a record-breaking lap time."
+  },
+  {
+    "id": "w_0872",
+    "bangla": "ভারোত্তোলন",
+    "accepted": [
+      "weightlifting"
+    ],
+    "level": 8,
+    "difficulty": "hard",
+    "example": "Proper form is paramount in Olympic weightlifting."
+  }
+]

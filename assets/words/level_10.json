@@ -1,0 +1,759 @@
+[
+  {
+    "id": "w_1001",
+    "bangla": "চিন্তা",
+    "accepted": [
+      "thought",
+      "worry"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "A creative thought sparked his idea."
+  },
+  {
+    "id": "w_1002",
+    "bangla": "স্বপ্ন",
+    "accepted": [
+      "dream"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Work diligently to fulfill your dream."
+  },
+  {
+    "id": "w_1003",
+    "bangla": "আশা",
+    "accepted": [
+      "hope"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Hope inspires us during difficulties."
+  },
+  {
+    "id": "w_1004",
+    "bangla": "বিশ্বাস",
+    "accepted": [
+      "belief",
+      "faith"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Unshakable faith overcomes adversity."
+  },
+  {
+    "id": "w_1005",
+    "bangla": "ভালোবাসা",
+    "accepted": [
+      "love",
+      "affection"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Maternal love knows no boundaries."
+  },
+  {
+    "id": "w_1006",
+    "bangla": "দয়া",
+    "accepted": [
+      "kindness",
+      "mercy"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Show unconditional kindness to all beings."
+  },
+  {
+    "id": "w_1007",
+    "bangla": "ক্ষমা",
+    "accepted": [
+      "forgiveness"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Forgiveness frees your heart from bitterness."
+  },
+  {
+    "id": "w_1008",
+    "bangla": "কৃতজ্ঞতা",
+    "accepted": [
+      "gratitude"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Express sincere gratitude for helpful deeds."
+  },
+  {
+    "id": "w_1009",
+    "bangla": "জ্ঞান",
+    "accepted": [
+      "knowledge",
+      "wisdom"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Knowledge is an unending treasure."
+  },
+  {
+    "id": "w_1010",
+    "bangla": "বুদ্ধি",
+    "accepted": [
+      "intelligence",
+      "wit"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "He solved the puzzle with keen wit."
+  },
+  {
+    "id": "w_1011",
+    "bangla": "স্মৃতি",
+    "accepted": [
+      "memory"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Sweet childhood memories warm the soul."
+  },
+  {
+    "id": "w_1012",
+    "bangla": "সময়",
+    "accepted": [
+      "time"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Time and tide wait for no man."
+  },
+  {
+    "id": "w_1013",
+    "bangla": "জীবন",
+    "accepted": [
+      "life"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Live an honorable and purposeful life."
+  },
+  {
+    "id": "w_1014",
+    "bangla": "মৃত্যু",
+    "accepted": [
+      "death"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Death is the inevitable natural conclusion of life."
+  },
+  {
+    "id": "w_1015",
+    "bangla": "মন",
+    "accepted": [
+      "mind",
+      "heart"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "A calm mind thinks with clarity."
+  },
+  {
+    "id": "w_1016",
+    "bangla": "ইচ্ছা",
+    "accepted": [
+      "wish",
+      "desire"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "She made a wish upon a shooting star."
+  },
+  {
+    "id": "w_1017",
+    "bangla": "লক্ষ্য",
+    "accepted": [
+      "goal",
+      "target"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Aim straight for your intended goal."
+  },
+  {
+    "id": "w_1018",
+    "bangla": "উদ্দেশ্য",
+    "accepted": [
+      "purpose",
+      "objective"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "He acts with deliberate moral purpose."
+  },
+  {
+    "id": "w_1019",
+    "bangla": "সাফল্য",
+    "accepted": [
+      "success"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Consistent effort yields enduring success."
+  },
+  {
+    "id": "w_1020",
+    "bangla": "ব্যর্থতা",
+    "accepted": [
+      "failure"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Failure is merely the opportunity to begin again."
+  },
+  {
+    "id": "w_1021",
+    "bangla": "সুযোগ",
+    "accepted": [
+      "opportunity"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Seize every chance for constructive learning."
+  },
+  {
+    "id": "w_1022",
+    "bangla": "শর্ত",
+    "accepted": [
+      "condition"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Read every legal condition attentively."
+  },
+  {
+    "id": "w_1023",
+    "bangla": "নিয়ম",
+    "accepted": [
+      "rule",
+      "regulation"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Abide by established traffic rules."
+  },
+  {
+    "id": "w_1024",
+    "bangla": "কারণ",
+    "accepted": [
+      "reason",
+      "cause"
+    ],
+    "level": 10,
+    "difficulty": "easy",
+    "example": "Explain the logical reason for your conclusion."
+  },
+  {
+    "id": "w_1025",
+    "bangla": "বিশ্লেষণ",
+    "accepted": [
+      "analysis"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Careful data analysis reveals subtle trends."
+  },
+  {
+    "id": "w_1026",
+    "bangla": "পর্যালোচনা",
+    "accepted": [
+      "review",
+      "critique"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "The editor wrote a balanced book review."
+  },
+  {
+    "id": "w_1027",
+    "bangla": "সিদ্ধান্ত",
+    "accepted": [
+      "decision"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Make a well-considered decision after research."
+  },
+  {
+    "id": "w_1028",
+    "bangla": "উপসংহার",
+    "accepted": [
+      "conclusion"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Summarize key findings in the final conclusion."
+  },
+  {
+    "id": "w_1029",
+    "bangla": "যুক্তি",
+    "accepted": [
+      "argument",
+      "logic"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Present sound logic to support your argument."
+  },
+  {
+    "id": "w_1030",
+    "bangla": "প্রমাণ",
+    "accepted": [
+      "proof",
+      "evidence"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "The detective uncovered irrefutable forensic evidence."
+  },
+  {
+    "id": "w_1031",
+    "bangla": "অনুমান",
+    "accepted": [
+      "hypothesis",
+      "guess"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Scientists test their initial hypothesis in labs."
+  },
+  {
+    "id": "w_1032",
+    "bangla": "গবেষণা",
+    "accepted": [
+      "research"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Scientific research broadens medical horizons."
+  },
+  {
+    "id": "w_1033",
+    "bangla": "তত্ত্ব",
+    "accepted": [
+      "theory"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Einstein's theory of relativity revolutionized physics."
+  },
+  {
+    "id": "w_1034",
+    "bangla": "বাস্তবতা",
+    "accepted": [
+      "reality"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Face practical reality with resolute optimism."
+  },
+  {
+    "id": "w_1035",
+    "bangla": "কল্পনা",
+    "accepted": [
+      "imagination"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Creative writing fuels limitless imagination."
+  },
+  {
+    "id": "w_1036",
+    "bangla": "দৃষ্টিভঙ্গি",
+    "accepted": [
+      "perspective"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Traveling broadens your cultural perspective."
+  },
+  {
+    "id": "w_1037",
+    "bangla": "মূল্যায়ন",
+    "accepted": [
+      "evaluation",
+      "assessment"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Continuous assessment tracks academic progress."
+  },
+  {
+    "id": "w_1038",
+    "bangla": "যোগ্যতা",
+    "accepted": [
+      "qualification",
+      "ability"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Her technical qualifications match the vacancy."
+  },
+  {
+    "id": "w_1039",
+    "bangla": "দক্ষতা",
+    "accepted": [
+      "skill",
+      "expertise"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Constant practice hones language expertise."
+  },
+  {
+    "id": "w_1040",
+    "bangla": "অভিজ্ঞতা",
+    "accepted": [
+      "experience"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Practical experience enhances theoretical knowledge."
+  },
+  {
+    "id": "w_1041",
+    "bangla": "পদ্ধতি",
+    "accepted": [
+      "method",
+      "technique"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "This teaching technique fosters lively discussions."
+  },
+  {
+    "id": "w_1042",
+    "bangla": "প্রক্রিয়া",
+    "accepted": [
+      "process"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Photosynthesis is an essential plant process."
+  },
+  {
+    "id": "w_1043",
+    "bangla": "ফলাফল",
+    "accepted": [
+      "result",
+      "outcome"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Hard work produced an admirable outcome."
+  },
+  {
+    "id": "w_1044",
+    "bangla": "প্রভাব",
+    "accepted": [
+      "influence",
+      "impact"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "A good mentor exercises positive lifelong influence."
+  },
+  {
+    "id": "w_1045",
+    "bangla": "পরিবর্তন",
+    "accepted": [
+      "change",
+      "transformation"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Technological transformation reshapes modern work."
+  },
+  {
+    "id": "w_1046",
+    "bangla": "উন্নতি",
+    "accepted": [
+      "improvement",
+      "advancement"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Noticeable improvement appeared in her writing."
+  },
+  {
+    "id": "w_1047",
+    "bangla": "অবনতি",
+    "accepted": [
+      "deterioration"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Neglect leads to the rapid deterioration of health."
+  },
+  {
+    "id": "w_1048",
+    "bangla": "সতর্কতা",
+    "accepted": [
+      "caution",
+      "alertness"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Proceed with utmost caution on slippery walkways."
+  },
+  {
+    "id": "w_1049",
+    "bangla": "নিয়ন্ত্রণ",
+    "accepted": [
+      "control"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Maintain steady control over the wheel."
+  },
+  {
+    "id": "w_1050",
+    "bangla": "সীমা",
+    "accepted": [
+      "limit",
+      "boundary"
+    ],
+    "level": 10,
+    "difficulty": "medium",
+    "example": "Know the ethical boundaries of competitive debate."
+  },
+  {
+    "id": "w_1051",
+    "bangla": "জ্ঞানতত্ত্ব",
+    "accepted": [
+      "epistemology"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Epistemology investigates the origins of human knowledge."
+  },
+  {
+    "id": "w_1052",
+    "bangla": "নীতিশাস্ত্র",
+    "accepted": [
+      "ethics",
+      "moral philosophy"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Medical ethics mandate patient confidentiality."
+  },
+  {
+    "id": "w_1053",
+    "bangla": "নান্দনিকতা",
+    "accepted": [
+      "aesthetics"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Architectural aesthetics harmonize form and utility."
+  },
+  {
+    "id": "w_1054",
+    "bangla": "যুক্তিশাস্ত্র",
+    "accepted": [
+      "logic"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Rigorous logic underpins mathematical proofs."
+  },
+  {
+    "id": "w_1055",
+    "bangla": "পরাবাস্তবতা",
+    "accepted": [
+      "surrealism"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Surrealism juxtaposes dreamscapes in visual art."
+  },
+  {
+    "id": "w_1056",
+    "bangla": "দ্বান্দ্বিকতা",
+    "accepted": [
+      "dialectics"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Hegelian dialectics explores thesis, antithesis, and synthesis."
+  },
+  {
+    "id": "w_1057",
+    "bangla": "আত্মানুসন্ধান",
+    "accepted": [
+      "introspection",
+      "self-examination"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Quiet introspection uncovers inner purpose."
+  },
+  {
+    "id": "w_1058",
+    "bangla": "দার্শনিক",
+    "accepted": [
+      "philosopher"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "The ancient philosopher questioned societal dogmas."
+  },
+  {
+    "id": "w_1059",
+    "bangla": "প্রজ্ঞা",
+    "accepted": [
+      "wisdom",
+      "discernment"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Elder statesmen provided discernment during crises."
+  },
+  {
+    "id": "w_1060",
+    "bangla": "প্রজ্ঞাময়",
+    "accepted": [
+      "sagacious",
+      "enlightened"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Her sagacious counsel averted impending conflict."
+  },
+  {
+    "id": "w_1061",
+    "bangla": "স্বতঃসিদ্ধ",
+    "accepted": [
+      "axiomatic",
+      "self-evident"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Geometric deductions derive from axiomatic postulates."
+  },
+  {
+    "id": "w_1062",
+    "bangla": "অমূর্ত",
+    "accepted": [
+      "abstract"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Justice and liberty are profound abstract concepts."
+  },
+  {
+    "id": "w_1063",
+    "bangla": "পদ্ধতিগত",
+    "accepted": [
+      "methodological"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "The researcher adhered to a rigorous methodological framework."
+  },
+  {
+    "id": "w_1064",
+    "bangla": "বহুমাত্রিক",
+    "accepted": [
+      "multidimensional"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Poverty alleviation requires a multidimensional approach."
+  },
+  {
+    "id": "w_1065",
+    "bangla": "দূরদর্শিতা",
+    "accepted": [
+      "foresight",
+      "vision"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Visionary foresight prepared the institution for future shifts."
+  },
+  {
+    "id": "w_1066",
+    "bangla": "অনিবার্য",
+    "accepted": [
+      "inevitable"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Change is the only constant, inevitable reality."
+  },
+  {
+    "id": "w_1067",
+    "bangla": "অপ্রতিরোধ্য",
+    "accepted": [
+      "irresistible",
+      "unstoppable"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "The team possessed an unstoppable momentum."
+  },
+  {
+    "id": "w_1068",
+    "bangla": "কালজয়ী",
+    "accepted": [
+      "timeless",
+      "immortal"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Rabindranath's poetry possesses timeless appeal."
+  },
+  {
+    "id": "w_1069",
+    "bangla": "অতুলনীয়",
+    "accepted": [
+      "unmatched",
+      "incomparable"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Her vocal performance demonstrated unmatched mastery."
+  },
+  {
+    "id": "w_1070",
+    "bangla": "অনবদ্য",
+    "accepted": [
+      "flawless",
+      "impeccable"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "The pianist played with impeccable technique."
+  },
+  {
+    "id": "w_1071",
+    "bangla": "সার্বজনীন",
+    "accepted": [
+      "universal"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "Human rights are universally applicable to every individual."
+  },
+  {
+    "id": "w_1072",
+    "bangla": "উদারচেতা",
+    "accepted": [
+      "magnanimous",
+      "broad-minded"
+    ],
+    "level": 10,
+    "difficulty": "hard",
+    "example": "A magnanimous leader forgives petty political slights."
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "w_0501",
+    "bangla": "মাথা",
+    "accepted": [
+      "head"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Nod your head in agreement."
+  },
+  {
+    "id": "w_0502",
+    "bangla": "চুল",
+    "accepted": [
+      "hair"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "She combed her long dark hair."
+  },
+  {
+    "id": "w_0503",
+    "bangla": "চোখ",
+    "accepted": [
+      "eye"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Protect your eyes from bright glare."
+  },
+  {
+    "id": "w_0504",
+    "bangla": "কান",
+    "accepted": [
+      "ear"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "He cupped his ear to listen."
+  },
+  {
+    "id": "w_0505",
+    "bangla": "নাক",
+    "accepted": [
+      "nose"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Smell the flowers with your nose."
+  },
+  {
+    "id": "w_0506",
+    "bangla": "মুখ",
+    "accepted": [
+      "mouth",
+      "face"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Rinse your mouth after eating."
+  },
+  {
+    "id": "w_0507",
+    "bangla": "দাঁত",
+    "accepted": [
+      "tooth",
+      "teeth"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Brush your teeth twice a day."
+  },
+  {
+    "id": "w_0508",
+    "bangla": "জিহ্বা",
+    "accepted": [
+      "tongue"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "The tongue perceives diverse tastes."
+  },
+  {
+    "id": "w_0509",
+    "bangla": "হাত",
+    "accepted": [
+      "hand"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Wash your hands before dinner."
+  },
+  {
+    "id": "w_0510",
+    "bangla": "পা",
+    "accepted": [
+      "leg",
+      "foot"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Rest your tired feet."
+  },
+  {
+    "id": "w_0511",
+    "bangla": "আঙুল",
+    "accepted": [
+      "finger"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "He pointed his index finger."
+  },
+  {
+    "id": "w_0512",
+    "bangla": "পায়ের পাতা",
+    "accepted": [
+      "toe"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Wiggle your toes in sand."
+  },
+  {
+    "id": "w_0513",
+    "bangla": "পেট",
+    "accepted": [
+      "stomach",
+      "belly"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Eat light meals if your stomach hurts."
+  },
+  {
+    "id": "w_0514",
+    "bangla": "বুক",
+    "accepted": [
+      "chest"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Take a deep breath into your chest."
+  },
+  {
+    "id": "w_0515",
+    "bangla": "পিঠ",
+    "accepted": [
+      "back"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Sit upright to keep your back straight."
+  },
+  {
+    "id": "w_0516",
+    "bangla": "গলা",
+    "accepted": [
+      "neck",
+      "throat"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "A warm scarf wraps around the neck."
+  },
+  {
+    "id": "w_0517",
+    "bangla": "কাঁধ",
+    "accepted": [
+      "shoulder"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Carry your school bag over your shoulder."
+  },
+  {
+    "id": "w_0518",
+    "bangla": "হাঁটু",
+    "accepted": [
+      "knee"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Bend your knees while exercising."
+  },
+  {
+    "id": "w_0519",
+    "bangla": "কনুই",
+    "accepted": [
+      "elbow"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Rest your elbows off the table."
+  },
+  {
+    "id": "w_0520",
+    "bangla": "ত্বক",
+    "accepted": [
+      "skin"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Moisturizer keeps your skin soft."
+  },
+  {
+    "id": "w_0521",
+    "bangla": "রক্ত",
+    "accepted": [
+      "blood"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Healthy blood delivers oxygen."
+  },
+  {
+    "id": "w_0522",
+    "bangla": "হাড়",
+    "accepted": [
+      "bone"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Calcium builds strong bones."
+  },
+  {
+    "id": "w_0523",
+    "bangla": "জামা",
+    "accepted": [
+      "shirt",
+      "dress"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Wear a neat ironed shirt."
+  },
+  {
+    "id": "w_0524",
+    "bangla": "প্যান্ট",
+    "accepted": [
+      "pants",
+      "trousers"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "He bought blue cotton pants."
+  },
+  {
+    "id": "w_0525",
+    "bangla": "জুতা",
+    "accepted": [
+      "shoe",
+      "shoes"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Tie your running shoes securely."
+  },
+  {
+    "id": "w_0526",
+    "bangla": "মোজা",
+    "accepted": [
+      "socks"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Warm wool socks protect in winter."
+  },
+  {
+    "id": "w_0527",
+    "bangla": "টুপি",
+    "accepted": [
+      "cap",
+      "hat"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Wear a straw hat on sunny days."
+  },
+  {
+    "id": "w_0528",
+    "bangla": "হাসি",
+    "accepted": [
+      "smile",
+      "laugh"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "A bright smile brings joy."
+  },
+  {
+    "id": "w_0529",
+    "bangla": "কান্না",
+    "accepted": [
+      "cry",
+      "tears"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Tears cleared her heavy heart."
+  },
+  {
+    "id": "w_0530",
+    "bangla": "সুখ",
+    "accepted": [
+      "happiness",
+      "joy"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Sharing brings true inner happiness."
+  },
+  {
+    "id": "w_0531",
+    "bangla": "দুঃখ",
+    "accepted": [
+      "sorrow",
+      "sadness"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Comfort a friend in sorrow."
+  },
+  {
+    "id": "w_0532",
+    "bangla": "রাগ",
+    "accepted": [
+      "anger"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Control anger through calm breathing."
+  },
+  {
+    "id": "w_0533",
+    "bangla": "ভয়",
+    "accepted": [
+      "fear"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Courage conquers every hidden fear."
+  },
+  {
+    "id": "w_0534",
+    "bangla": "ঘুম",
+    "accepted": [
+      "sleep"
+    ],
+    "level": 5,
+    "difficulty": "easy",
+    "example": "Get eight hours of restful sleep."
+  },
+  {
+    "id": "w_0535",
+    "bangla": "হৃদয়",
+    "accepted": [
+      "heart"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Exercise keeps the heart vigorous."
+  },
+  {
+    "id": "w_0536",
+    "bangla": "ফুসফুস",
+    "accepted": [
+      "lung",
+      "lungs"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Deep breaths oxygenate your lungs."
+  },
+  {
+    "id": "w_0537",
+    "bangla": "মস্তিষ্ক",
+    "accepted": [
+      "brain"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Puzzles stimulate the human brain."
+  },
+  {
+    "id": "w_0538",
+    "bangla": "মাংসপেশি",
+    "accepted": [
+      "muscle"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Exercise develops lean muscle."
+  },
+  {
+    "id": "w_0539",
+    "bangla": "স্বাস্থ্য",
+    "accepted": [
+      "health"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Good health is greater than wealth."
+  },
+  {
+    "id": "w_0540",
+    "bangla": "রোগ",
+    "accepted": [
+      "disease",
+      "illness"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Clean habits ward off disease."
+  },
+  {
+    "id": "w_0541",
+    "bangla": "ওষুধ",
+    "accepted": [
+      "medicine"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Take prescribed medicine on time."
+  },
+  {
+    "id": "w_0542",
+    "bangla": "চিকিৎসক",
+    "accepted": [
+      "doctor",
+      "physician"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "The physician examined the patient."
+  },
+  {
+    "id": "w_0543",
+    "bangla": "নার্স",
+    "accepted": [
+      "nurse"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "The compassionate nurse tended the ward."
+  },
+  {
+    "id": "w_0544",
+    "bangla": "হাসপাতাল",
+    "accepted": [
+      "hospital"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "The modern hospital offers emergency care."
+  },
+  {
+    "id": "w_0545",
+    "bangla": "ক্লান্তি",
+    "accepted": [
+      "fatigue",
+      "tiredness"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "A cool shower washes away fatigue."
+  },
+  {
+    "id": "w_0546",
+    "bangla": "বিশ্রাম",
+    "accepted": [
+      "rest",
+      "relaxation"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Rest after rigorous physical exertion."
+  },
+  {
+    "id": "w_0547",
+    "bangla": "ব্যায়াম",
+    "accepted": [
+      "exercise"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Daily exercise builds muscular stamina."
+  },
+  {
+    "id": "w_0548",
+    "bangla": "আনন্দ",
+    "accepted": [
+      "delight",
+      "cheer"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Festivals bring immense communal cheer."
+  },
+  {
+    "id": "w_0549",
+    "bangla": "আশ্চর্য",
+    "accepted": [
+      "surprise",
+      "wonder"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "The magic show caused wide-eyed wonder."
+  },
+  {
+    "id": "w_0550",
+    "bangla": "উদ্বেগ",
+    "accepted": [
+      "anxiety",
+      "worry"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Calm reflection eases needless anxiety."
+  },
+  {
+    "id": "w_0551",
+    "bangla": "পোশাক",
+    "accepted": [
+      "attire",
+      "garment"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "She wore traditional festive attire."
+  },
+  {
+    "id": "w_0552",
+    "bangla": "চশমা",
+    "accepted": [
+      "glasses",
+      "spectacles"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "He wears spectacles for reading."
+  },
+  {
+    "id": "w_0553",
+    "bangla": "পরিষ্কার",
+    "accepted": [
+      "clean"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Keep your study desk neat and clean."
+  },
+  {
+    "id": "w_0554",
+    "bangla": "অপরিচ্ছন্ন",
+    "accepted": [
+      "dirty",
+      "untidy"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Avoid walking with untidy footwear indoors."
+  },
+  {
+    "id": "w_0555",
+    "bangla": "চিকিৎসা",
+    "accepted": [
+      "treatment",
+      "therapy"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Prompt treatment ensures quick recovery."
+  },
+  {
+    "id": "w_0556",
+    "bangla": "আরোগ্য",
+    "accepted": [
+      "recovery",
+      "healing"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "We wish him a speedy recovery."
+  },
+  {
+    "id": "w_0557",
+    "bangla": "সাহস",
+    "accepted": [
+      "courage",
+      "bravery"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Firefighters display extraordinary bravery."
+  },
+  {
+    "id": "w_0558",
+    "bangla": "ধৈর্য",
+    "accepted": [
+      "patience"
+    ],
+    "level": 5,
+    "difficulty": "medium",
+    "example": "Mastering a skill requires steadfast patience."
+  },
+  {
+    "id": "w_0559",
+    "bangla": "অনাক্রম্যতা",
+    "accepted": [
+      "immunity"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Citrus fruits bolster natural immunity."
+  },
+  {
+    "id": "w_0560",
+    "bangla": "প্রতিষেধক",
+    "accepted": [
+      "vaccine"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Vaccines protect populations from pandemics."
+  },
+  {
+    "id": "w_0561",
+    "bangla": "উপশম",
+    "accepted": [
+      "alleviation",
+      "relief"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Herbal balms provide soothing relief."
+  },
+  {
+    "id": "w_0562",
+    "bangla": "মানসিকতা",
+    "accepted": [
+      "mentality",
+      "mindset"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "A positive mindset unlocks opportunities."
+  },
+  {
+    "id": "w_0563",
+    "bangla": "আত্মবিশ্বাস",
+    "accepted": [
+      "confidence"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Thorough preparation builds genuine confidence."
+  },
+  {
+    "id": "w_0564",
+    "bangla": "সহনশীলতা",
+    "accepted": [
+      "tolerance",
+      "resilience"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Emotional resilience overcomes hardships."
+  },
+  {
+    "id": "w_0565",
+    "bangla": "স্বাস্থ্যবিধি",
+    "accepted": [
+      "hygiene",
+      "sanitation"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Personal hygiene prevents bacterial infections."
+  },
+  {
+    "id": "w_0566",
+    "bangla": "পুনর্বাসন",
+    "accepted": [
+      "rehabilitation"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "The clinic aids in physical rehabilitation."
+  },
+  {
+    "id": "w_0567",
+    "bangla": "সচেতনতা",
+    "accepted": [
+      "awareness",
+      "consciousness"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Public awareness campaigns curb illnesses."
+  },
+  {
+    "id": "w_0568",
+    "bangla": "জীবনীশক্তি",
+    "accepted": [
+      "vitality"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Wholesome rest restores youthful vitality."
+  },
+  {
+    "id": "w_0569",
+    "bangla": "ভারসাম্য",
+    "accepted": [
+      "equilibrium",
+      "balance"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Work-life balance fosters peace of mind."
+  },
+  {
+    "id": "w_0570",
+    "bangla": "সৌহার্দ্যপূর্ণ",
+    "accepted": [
+      "cordial",
+      "amiable"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "The hosts extended a cordial welcome."
+  },
+  {
+    "id": "w_0571",
+    "bangla": "অনুভূতি",
+    "accepted": [
+      "sensation",
+      "emotion"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Music evokes profound emotional responses."
+  },
+  {
+    "id": "w_0572",
+    "bangla": "পরিশুদ্ধ",
+    "accepted": [
+      "purified",
+      "refined"
+    ],
+    "level": 5,
+    "difficulty": "hard",
+    "example": "Drink thoroughly purified spring water."
+  }
+]

@@ -1,0 +1,750 @@
+[
+  {
+    "id": "w_0201",
+    "bangla": "কলম",
+    "accepted": [
+      "pen"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Write your answer with a pen."
+  },
+  {
+    "id": "w_0202",
+    "bangla": "পেন্সিল",
+    "accepted": [
+      "pencil"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Draw a sketch with a pencil."
+  },
+  {
+    "id": "w_0203",
+    "bangla": "খাতা",
+    "accepted": [
+      "notebook"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Take notes in your notebook."
+  },
+  {
+    "id": "w_0204",
+    "bangla": "কাগজ",
+    "accepted": [
+      "paper"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Write on clean white paper."
+  },
+  {
+    "id": "w_0205",
+    "bangla": "শ্রেণি",
+    "accepted": [
+      "class"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "The bell rang for our first class."
+  },
+  {
+    "id": "w_0206",
+    "bangla": "শিক্ষক",
+    "accepted": [
+      "teacher"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Our teacher explains clearly."
+  },
+  {
+    "id": "w_0207",
+    "bangla": "ছাত্র",
+    "accepted": [
+      "student"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Every student listened attentively."
+  },
+  {
+    "id": "w_0208",
+    "bangla": "স্কুল",
+    "accepted": [
+      "school"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "We walk to school together."
+  },
+  {
+    "id": "w_0209",
+    "bangla": "পাঠ",
+    "accepted": [
+      "lesson"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Today's lesson was interesting."
+  },
+  {
+    "id": "w_0210",
+    "bangla": "বোর্ড",
+    "accepted": [
+      "board"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Look closely at the white board."
+  },
+  {
+    "id": "w_0211",
+    "bangla": "চক",
+    "accepted": [
+      "chalk"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "He writes with white chalk."
+  },
+  {
+    "id": "w_0212",
+    "bangla": "ডাস্টার",
+    "accepted": [
+      "duster",
+      "eraser"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Clean the board with a duster."
+  },
+  {
+    "id": "w_0213",
+    "bangla": "টেবিল",
+    "accepted": [
+      "table"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Place your books on the table."
+  },
+  {
+    "id": "w_0214",
+    "bangla": "চেয়ার",
+    "accepted": [
+      "chair"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Sit comfortably in your chair."
+  },
+  {
+    "id": "w_0215",
+    "bangla": "ঘড়ি",
+    "accepted": [
+      "clock",
+      "watch"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "The wall clock ticks steadily."
+  },
+  {
+    "id": "w_0216",
+    "bangla": "ঘণ্টা",
+    "accepted": [
+      "bell"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "The recess bell is ringing."
+  },
+  {
+    "id": "w_0217",
+    "bangla": "দেয়াল",
+    "accepted": [
+      "wall"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "A map hangs on the classroom wall."
+  },
+  {
+    "id": "w_0218",
+    "bangla": "ছবি",
+    "accepted": [
+      "picture",
+      "photo"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "She drew a lovely picture."
+  },
+  {
+    "id": "w_0219",
+    "bangla": "শব্দ",
+    "accepted": [
+      "word"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Spell this English word correctly."
+  },
+  {
+    "id": "w_0220",
+    "bangla": "বাক্য",
+    "accepted": [
+      "sentence"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Write a complete sentence."
+  },
+  {
+    "id": "w_0221",
+    "bangla": "অক্ষর",
+    "accepted": [
+      "letter"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Learn each letter of the alphabet."
+  },
+  {
+    "id": "w_0222",
+    "bangla": "পড়া",
+    "accepted": [
+      "read"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Read storybooks to grow your mind."
+  },
+  {
+    "id": "w_0223",
+    "bangla": "লেখা",
+    "accepted": [
+      "write"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Write your name neatly."
+  },
+  {
+    "id": "w_0224",
+    "bangla": "বলা",
+    "accepted": [
+      "speak",
+      "say"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Always speak the honest truth."
+  },
+  {
+    "id": "w_0225",
+    "bangla": "শোনা",
+    "accepted": [
+      "listen",
+      "hear"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Listen carefully to instructions."
+  },
+  {
+    "id": "w_0226",
+    "bangla": "শেখা",
+    "accepted": [
+      "learn"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "We learn new words every single day."
+  },
+  {
+    "id": "w_0227",
+    "bangla": "আঁকা",
+    "accepted": [
+      "draw",
+      "paint"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Children love to draw flowers."
+  },
+  {
+    "id": "w_0228",
+    "bangla": "বসা",
+    "accepted": [
+      "sit"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Please sit down quietly."
+  },
+  {
+    "id": "w_0229",
+    "bangla": "দাঁড়ানো",
+    "accepted": [
+      "stand"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Stand up when greeting someone."
+  },
+  {
+    "id": "w_0230",
+    "bangla": "হাঁটা",
+    "accepted": [
+      "walk"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "A morning walk keeps you healthy."
+  },
+  {
+    "id": "w_0231",
+    "bangla": "দৌড়ানো",
+    "accepted": [
+      "run"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Do not run across the corridor."
+  },
+  {
+    "id": "w_0232",
+    "bangla": "খেলার মাঠ",
+    "accepted": [
+      "playground"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "We play football on the playground."
+  },
+  {
+    "id": "w_0233",
+    "bangla": "খেলা",
+    "accepted": [
+      "play",
+      "game"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Children play joyful games outside."
+  },
+  {
+    "id": "w_0234",
+    "bangla": "প্রশ্ন",
+    "accepted": [
+      "question"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Raise your hand to ask a question."
+  },
+  {
+    "id": "w_0235",
+    "bangla": "উত্তর",
+    "accepted": [
+      "answer"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "She gave the correct answer."
+  },
+  {
+    "id": "w_0236",
+    "bangla": "সঠিক",
+    "accepted": [
+      "correct",
+      "right"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Your spelling is completely right."
+  },
+  {
+    "id": "w_0237",
+    "bangla": "ভুল",
+    "accepted": [
+      "wrong",
+      "mistake"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "Learn from every honest mistake."
+  },
+  {
+    "id": "w_0238",
+    "bangla": "নম্বর",
+    "accepted": [
+      "number",
+      "mark"
+    ],
+    "level": 2,
+    "difficulty": "easy",
+    "example": "He scored top marks in math."
+  },
+  {
+    "id": "w_0239",
+    "bangla": "পরীক্ষা",
+    "accepted": [
+      "exam",
+      "test"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Study sincerely before your final exam."
+  },
+  {
+    "id": "w_0240",
+    "bangla": "সহপাঠী",
+    "accepted": [
+      "classmate"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "He shared his eraser with his classmate."
+  },
+  {
+    "id": "w_0241",
+    "bangla": "বিদ্যালয়",
+    "accepted": [
+      "institution",
+      "academy"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Our academy promotes knowledge."
+  },
+  {
+    "id": "w_0242",
+    "bangla": "লাইব্রেরি",
+    "accepted": [
+      "library"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Quietly read books in the library."
+  },
+  {
+    "id": "w_0243",
+    "bangla": "অভিধান",
+    "accepted": [
+      "dictionary"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Look up unknown words in the dictionary."
+  },
+  {
+    "id": "w_0244",
+    "bangla": "ব্যাকরণ",
+    "accepted": [
+      "grammar"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Grammar helps us write accurately."
+  },
+  {
+    "id": "w_0245",
+    "bangla": "কবিতা",
+    "accepted": [
+      "poem",
+      "poetry"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Recite this rhythmic poem aloud."
+  },
+  {
+    "id": "w_0246",
+    "bangla": "গল্প",
+    "accepted": [
+      "story"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Grandmother tells captivating stories."
+  },
+  {
+    "id": "w_0247",
+    "bangla": "রচনা",
+    "accepted": [
+      "essay"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Write an essay on your hobby."
+  },
+  {
+    "id": "w_0248",
+    "bangla": "অনুচ্ছেদ",
+    "accepted": [
+      "paragraph"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Write a short paragraph on seasons."
+  },
+  {
+    "id": "w_0249",
+    "bangla": "পৃষ্ঠা",
+    "accepted": [
+      "page"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Turn to page fifty of the reader."
+  },
+  {
+    "id": "w_0250",
+    "bangla": "ছুটি",
+    "accepted": [
+      "holiday",
+      "vacation"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "We visit our grandparents during vacation."
+  },
+  {
+    "id": "w_0251",
+    "bangla": "উপস্থিতি",
+    "accepted": [
+      "attendance"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Regular attendance is essential."
+  },
+  {
+    "id": "w_0252",
+    "bangla": "অনুপস্থিত",
+    "accepted": [
+      "absent"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Two students were absent today."
+  },
+  {
+    "id": "w_0253",
+    "bangla": "শৃঙ্খলা",
+    "accepted": [
+      "discipline"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Discipline builds good character."
+  },
+  {
+    "id": "w_0254",
+    "bangla": "মনোযোগ",
+    "accepted": [
+      "attention"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Pay close attention in class."
+  },
+  {
+    "id": "w_0255",
+    "bangla": "অনুশীলন",
+    "accepted": [
+      "practice",
+      "exercise"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Daily practice leads to perfection."
+  },
+  {
+    "id": "w_0256",
+    "bangla": "হোমওয়ার্ক",
+    "accepted": [
+      "homework"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Complete your homework before evening."
+  },
+  {
+    "id": "w_0257",
+    "bangla": "পুরস্কার",
+    "accepted": [
+      "prize",
+      "award"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "She won first prize in spelling."
+  },
+  {
+    "id": "w_0258",
+    "bangla": "প্রতিযোগিতা",
+    "accepted": [
+      "competition",
+      "contest"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "Join the annual spelling competition."
+  },
+  {
+    "id": "w_0259",
+    "bangla": "স্মরণ",
+    "accepted": [
+      "memory",
+      "remembrance"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "He has an impressive memory for words."
+  },
+  {
+    "id": "w_0260",
+    "bangla": "জ্ঞানী",
+    "accepted": [
+      "wise",
+      "knowledgeable"
+    ],
+    "level": 2,
+    "difficulty": "medium",
+    "example": "A wise person listens more than speaks."
+  },
+  {
+    "id": "w_0261",
+    "bangla": "মেধাবী",
+    "accepted": [
+      "meritorious",
+      "talented"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "She is a meritorious scholar."
+  },
+  {
+    "id": "w_0262",
+    "bangla": "পরিশ্রমী",
+    "accepted": [
+      "diligent",
+      "industrious"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "A diligent student achieves great goals."
+  },
+  {
+    "id": "w_0263",
+    "bangla": "অধ্যাবসায়",
+    "accepted": [
+      "perseverance"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "Success demands patient perseverance."
+  },
+  {
+    "id": "w_0264",
+    "bangla": "উচ্চারণ",
+    "accepted": [
+      "pronunciation"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "Practice standard English pronunciation."
+  },
+  {
+    "id": "w_0265",
+    "bangla": "জ্ঞানার্জন",
+    "accepted": [
+      "learning",
+      "acquisition"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "Lifelong learning enriches our worldview."
+  },
+  {
+    "id": "w_0266",
+    "bangla": "সহযোগিতা",
+    "accepted": [
+      "cooperation",
+      "collaboration"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "Teamwork requires sincere cooperation."
+  },
+  {
+    "id": "w_0267",
+    "bangla": "সততা",
+    "accepted": [
+      "honesty",
+      "integrity"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "Honesty is the most admired virtue."
+  },
+  {
+    "id": "w_0268",
+    "bangla": "কৃতিত্ব",
+    "accepted": [
+      "achievement",
+      "accomplishment"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "Winning the tournament was an outstanding achievement."
+  },
+  {
+    "id": "w_0269",
+    "bangla": "অনুপ্রেরণা",
+    "accepted": [
+      "inspiration"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "Great teachers offer profound inspiration."
+  },
+  {
+    "id": "w_0270",
+    "bangla": "শৃঙ্খলাবোধ",
+    "accepted": [
+      "discipline",
+      "orderliness"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "Orderliness brings calm to our work."
+  },
+  {
+    "id": "w_0271",
+    "bangla": "মননশীলতা",
+    "accepted": [
+      "mindfulness",
+      "intellect"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "Reading cultivates active intellect."
+  },
+  {
+    "id": "w_0272",
+    "bangla": "উদ্ভাবন",
+    "accepted": [
+      "innovation",
+      "invention"
+    ],
+    "level": 2,
+    "difficulty": "hard",
+    "example": "Scientific innovation transforms society."
+  }
+]

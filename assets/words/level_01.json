@@ -1,0 +1,740 @@
+[
+  {
+    "id": "w_0101",
+    "bangla": "বড়",
+    "accepted": [
+      "big",
+      "large"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "This is a big house."
+  },
+  {
+    "id": "w_0102",
+    "bangla": "ছোট",
+    "accepted": [
+      "small",
+      "little"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "The little bird sings."
+  },
+  {
+    "id": "w_0103",
+    "bangla": "বই",
+    "accepted": [
+      "book"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "I read a good book."
+  },
+  {
+    "id": "w_0104",
+    "bangla": "পানি",
+    "accepted": [
+      "water"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Drink pure water every day."
+  },
+  {
+    "id": "w_0105",
+    "bangla": "বাড়ি",
+    "accepted": [
+      "house",
+      "home"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "My home is very peaceful."
+  },
+  {
+    "id": "w_0106",
+    "bangla": "সূর্য",
+    "accepted": [
+      "sun"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "The sun shines brightly."
+  },
+  {
+    "id": "w_0107",
+    "bangla": "চাঁদ",
+    "accepted": [
+      "moon"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "The moon appears at night."
+  },
+  {
+    "id": "w_0108",
+    "bangla": "গাছ",
+    "accepted": [
+      "tree"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "That banyan tree is very tall."
+  },
+  {
+    "id": "w_0109",
+    "bangla": "ফুল",
+    "accepted": [
+      "flower"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "The rose is a sweet flower."
+  },
+  {
+    "id": "w_0110",
+    "bangla": "মা",
+    "accepted": [
+      "mother",
+      "mom"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "My mother loves me dearly."
+  },
+  {
+    "id": "w_0111",
+    "bangla": "বাবা",
+    "accepted": [
+      "father",
+      "dad"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "My father is a teacher."
+  },
+  {
+    "id": "w_0112",
+    "bangla": "ভাই",
+    "accepted": [
+      "brother"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "I have an elder brother."
+  },
+  {
+    "id": "w_0113",
+    "bangla": "বোন",
+    "accepted": [
+      "sister"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "My sister studies in school."
+  },
+  {
+    "id": "w_0114",
+    "bangla": "বন্ধু",
+    "accepted": [
+      "friend"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "A good friend is a true blessing."
+  },
+  {
+    "id": "w_0115",
+    "bangla": "লাল",
+    "accepted": [
+      "red"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Apples are bright red."
+  },
+  {
+    "id": "w_0116",
+    "bangla": "নীল",
+    "accepted": [
+      "blue"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "The sky is deep blue."
+  },
+  {
+    "id": "w_0117",
+    "bangla": "সবুজ",
+    "accepted": [
+      "green"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Fresh grass is green."
+  },
+  {
+    "id": "w_0118",
+    "bangla": "সাদা",
+    "accepted": [
+      "white"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Snow is pure white."
+  },
+  {
+    "id": "w_0119",
+    "bangla": "কালো",
+    "accepted": [
+      "black"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "The night is pitch black."
+  },
+  {
+    "id": "w_0120",
+    "bangla": "হলুদ",
+    "accepted": [
+      "yellow"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Sunflowers are bright yellow."
+  },
+  {
+    "id": "w_0121",
+    "bangla": "এক",
+    "accepted": [
+      "one"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "I have one brother."
+  },
+  {
+    "id": "w_0122",
+    "bangla": "দুই",
+    "accepted": [
+      "two"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "A bird has two wings."
+  },
+  {
+    "id": "w_0123",
+    "bangla": "তিন",
+    "accepted": [
+      "three"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "A triangle has three corners."
+  },
+  {
+    "id": "w_0124",
+    "bangla": "চার",
+    "accepted": [
+      "four"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "A table has four legs."
+  },
+  {
+    "id": "w_0125",
+    "bangla": "পাঁচ",
+    "accepted": [
+      "five"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "We have five fingers on each hand."
+  },
+  {
+    "id": "w_0126",
+    "bangla": "ছয়",
+    "accepted": [
+      "six"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "An insect has six legs."
+  },
+  {
+    "id": "w_0127",
+    "bangla": "সাত",
+    "accepted": [
+      "seven"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "There are seven days in a week."
+  },
+  {
+    "id": "w_0128",
+    "bangla": "আট",
+    "accepted": [
+      "eight"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "An octopus has eight arms."
+  },
+  {
+    "id": "w_0129",
+    "bangla": "নয়",
+    "accepted": [
+      "nine"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Count from one to nine."
+  },
+  {
+    "id": "w_0130",
+    "bangla": "দশ",
+    "accepted": [
+      "ten"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Count up to ten carefully."
+  },
+  {
+    "id": "w_0131",
+    "bangla": "দিন",
+    "accepted": [
+      "day"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Today is a sunny day."
+  },
+  {
+    "id": "w_0132",
+    "bangla": "রাত",
+    "accepted": [
+      "night"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Stars twinkle in the dark night."
+  },
+  {
+    "id": "w_0133",
+    "bangla": "সকাল",
+    "accepted": [
+      "morning"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Early morning air is fresh."
+  },
+  {
+    "id": "w_0134",
+    "bangla": "পাখি",
+    "accepted": [
+      "bird"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "A little bird is singing."
+  },
+  {
+    "id": "w_0135",
+    "bangla": "মাছ",
+    "accepted": [
+      "fish"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Fish swim gracefully in ponds."
+  },
+  {
+    "id": "w_0136",
+    "bangla": "গরু",
+    "accepted": [
+      "cow"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "The cow gives us milk."
+  },
+  {
+    "id": "w_0137",
+    "bangla": "দুধ",
+    "accepted": [
+      "milk"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Milk is healthy for children."
+  },
+  {
+    "id": "w_0138",
+    "bangla": "ভাত",
+    "accepted": [
+      "rice"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Rice is our staple food."
+  },
+  {
+    "id": "w_0139",
+    "bangla": "চা",
+    "accepted": [
+      "tea"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Grandfather drinks hot tea."
+  },
+  {
+    "id": "w_0140",
+    "bangla": "ফল",
+    "accepted": [
+      "fruit"
+    ],
+    "level": 1,
+    "difficulty": "easy",
+    "example": "Mango is a sweet fruit."
+  },
+  {
+    "id": "w_0141",
+    "bangla": "পরিবার",
+    "accepted": [
+      "family"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "We are a happy family."
+  },
+  {
+    "id": "w_0142",
+    "bangla": "পিতা-মাতা",
+    "accepted": [
+      "parents"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Respect your parents always."
+  },
+  {
+    "id": "w_0143",
+    "bangla": "সন্ধ্যা",
+    "accepted": [
+      "evening"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Birds fly back in the evening."
+  },
+  {
+    "id": "w_0144",
+    "bangla": "দুপুর",
+    "accepted": [
+      "noon",
+      "midday"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "It gets hot at noon."
+  },
+  {
+    "id": "w_0145",
+    "bangla": "শিশির",
+    "accepted": [
+      "dew"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Morning dew rests on the grass."
+  },
+  {
+    "id": "w_0146",
+    "bangla": "আলো",
+    "accepted": [
+      "light"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Sunlight brings warmth."
+  },
+  {
+    "id": "w_0147",
+    "bangla": "বাতাস",
+    "accepted": [
+      "wind",
+      "breeze"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "A gentle wind blows softly."
+  },
+  {
+    "id": "w_0148",
+    "bangla": "মেঘ",
+    "accepted": [
+      "cloud"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "A white cloud floats above."
+  },
+  {
+    "id": "w_0149",
+    "bangla": "বৃষ্টি",
+    "accepted": [
+      "rain"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Children love to play in the rain."
+  },
+  {
+    "id": "w_0150",
+    "bangla": "নদী",
+    "accepted": [
+      "river"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "The Padma is a mighty river."
+  },
+  {
+    "id": "w_0151",
+    "bangla": "সাগর",
+    "accepted": [
+      "sea",
+      "ocean"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "The sea has salty water."
+  },
+  {
+    "id": "w_0152",
+    "bangla": "গ্রাম",
+    "accepted": [
+      "village"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "My village is green and quiet."
+  },
+  {
+    "id": "w_0153",
+    "bangla": "শহর",
+    "accepted": [
+      "city",
+      "town"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Dhaka is a bustling city."
+  },
+  {
+    "id": "w_0154",
+    "bangla": "পথ",
+    "accepted": [
+      "way",
+      "path"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Follow the right path."
+  },
+  {
+    "id": "w_0155",
+    "bangla": "রাস্তা",
+    "accepted": [
+      "road",
+      "street"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Cross the road carefully."
+  },
+  {
+    "id": "w_0156",
+    "bangla": "দরজা",
+    "accepted": [
+      "door"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Please shut the wooden door."
+  },
+  {
+    "id": "w_0157",
+    "bangla": "জানালা",
+    "accepted": [
+      "window"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Open the window for fresh air."
+  },
+  {
+    "id": "w_0158",
+    "bangla": "ঘর",
+    "accepted": [
+      "room"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "My room is clean and airy."
+  },
+  {
+    "id": "w_0159",
+    "bangla": "ছাদ",
+    "accepted": [
+      "roof"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Raindrops patter on the roof."
+  },
+  {
+    "id": "w_0160",
+    "bangla": "উঠান",
+    "accepted": [
+      "courtyard",
+      "yard"
+    ],
+    "level": 1,
+    "difficulty": "medium",
+    "example": "Chickens peck in the yard."
+  },
+  {
+    "id": "w_0161",
+    "bangla": "পরিবেশ",
+    "accepted": [
+      "environment"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "We must protect our green environment."
+  },
+  {
+    "id": "w_0162",
+    "bangla": "সংবিধান",
+    "accepted": [
+      "constitution"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "The constitution protects our rights."
+  },
+  {
+    "id": "w_0163",
+    "bangla": "সৌহার্দ্য",
+    "accepted": [
+      "friendliness",
+      "harmony"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "Live in peace and harmony with all."
+  },
+  {
+    "id": "w_0164",
+    "bangla": "সহমর্মিতা",
+    "accepted": [
+      "empathy",
+      "compassion"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "Show compassion to those in distress."
+  },
+  {
+    "id": "w_0165",
+    "bangla": "প্রভাত",
+    "accepted": [
+      "dawn",
+      "daybreak"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "Birds chirp sweetly at dawn."
+  },
+  {
+    "id": "w_0166",
+    "bangla": "প্রকৃতি",
+    "accepted": [
+      "nature"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "Nature offers immense beauty."
+  },
+  {
+    "id": "w_0167",
+    "bangla": "সূর্যোদয়",
+    "accepted": [
+      "sunrise"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "Watching the sunrise is refreshing."
+  },
+  {
+    "id": "w_0168",
+    "bangla": "সূর্যাস্ত",
+    "accepted": [
+      "sunset"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "The sunset turns the sky crimson."
+  },
+  {
+    "id": "w_0169",
+    "bangla": "দিগন্ত",
+    "accepted": [
+      "horizon"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "The sun dipped below the distant horizon."
+  },
+  {
+    "id": "w_0170",
+    "bangla": "নৈসর্গিক",
+    "accepted": [
+      "scenic",
+      "natural"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "The tea gardens offer scenic vistas."
+  },
+  {
+    "id": "w_0171",
+    "bangla": "মাতৃভূমি",
+    "accepted": [
+      "motherland",
+      "homeland"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "We deeply love our motherland."
+  },
+  {
+    "id": "w_0172",
+    "bangla": "ঐতিহ্য",
+    "accepted": [
+      "heritage",
+      "tradition"
+    ],
+    "level": 1,
+    "difficulty": "hard",
+    "example": "Protect our historical heritage."
+  }
+]

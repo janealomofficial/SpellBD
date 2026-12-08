@@ -1,0 +1,715 @@
+[
+  {
+    "id": "w_0301",
+    "bangla": "বাঘ",
+    "accepted": [
+      "tiger"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The Royal Bengal Tiger is majestic."
+  },
+  {
+    "id": "w_0302",
+    "bangla": "সিংহ",
+    "accepted": [
+      "lion"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The lion is the king of beasts."
+  },
+  {
+    "id": "w_0303",
+    "bangla": "হাতি",
+    "accepted": [
+      "elephant"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "An elephant has large ears."
+  },
+  {
+    "id": "w_0304",
+    "bangla": "ঘোড়া",
+    "accepted": [
+      "horse"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The white horse runs fast."
+  },
+  {
+    "id": "w_0305",
+    "bangla": "কুকুর",
+    "accepted": [
+      "dog"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "A faithful dog guards the home."
+  },
+  {
+    "id": "w_0306",
+    "bangla": "বিড়াল",
+    "accepted": [
+      "cat"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The cat drank warm milk."
+  },
+  {
+    "id": "w_0307",
+    "bangla": "ছাগল",
+    "accepted": [
+      "goat"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The goat grazes on the hill."
+  },
+  {
+    "id": "w_0308",
+    "bangla": "ভেড়া",
+    "accepted": [
+      "sheep"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Warm wool comes from sheep."
+  },
+  {
+    "id": "w_0309",
+    "bangla": "হরিণ",
+    "accepted": [
+      "deer"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "A spotted deer bounds through forest."
+  },
+  {
+    "id": "w_0310",
+    "bangla": "বানর",
+    "accepted": [
+      "monkey"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The lively monkey climbs trees."
+  },
+  {
+    "id": "w_0311",
+    "bangla": "খরগোশ",
+    "accepted": [
+      "rabbit",
+      "hare"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The fluffy white rabbit eats carrots."
+  },
+  {
+    "id": "w_0312",
+    "bangla": "শেয়াল",
+    "accepted": [
+      "fox",
+      "jackal"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The clever fox dashed into the bush."
+  },
+  {
+    "id": "w_0313",
+    "bangla": "ভালুক",
+    "accepted": [
+      "bear"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The black bear loves forest honey."
+  },
+  {
+    "id": "w_0314",
+    "bangla": "সাপ",
+    "accepted": [
+      "snake"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "A green snake slithered away."
+  },
+  {
+    "id": "w_0315",
+    "bangla": "ব্যাঙ",
+    "accepted": [
+      "frog"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The green frog croaks by the pond."
+  },
+  {
+    "id": "w_0316",
+    "bangla": "ঘুঘু",
+    "accepted": [
+      "dove"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "A gentle dove cooed on the branch."
+  },
+  {
+    "id": "w_0317",
+    "bangla": "কাক",
+    "accepted": [
+      "crow"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The clever crow solved the puzzle."
+  },
+  {
+    "id": "w_0318",
+    "bangla": "টিয়া",
+    "accepted": [
+      "parrot"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "A green parrot has a curved beak."
+  },
+  {
+    "id": "w_0319",
+    "bangla": "ময়ূর",
+    "accepted": [
+      "peacock"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The peacock displays colorful feathers."
+  },
+  {
+    "id": "w_0320",
+    "bangla": "হাঁস",
+    "accepted": [
+      "duck",
+      "swan"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Ducks glide peacefully on water."
+  },
+  {
+    "id": "w_0321",
+    "bangla": "দোয়েল",
+    "accepted": [
+      "magpie"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The magpie robin is our national bird."
+  },
+  {
+    "id": "w_0322",
+    "bangla": "কোকিল",
+    "accepted": [
+      "cuckoo"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The sweet song of the cuckoo heralds spring."
+  },
+  {
+    "id": "w_0323",
+    "bangla": "বুলবুল",
+    "accepted": [
+      "nightingale"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The nightingale sings at twilight."
+  },
+  {
+    "id": "w_0324",
+    "bangla": "চড়ুই",
+    "accepted": [
+      "sparrow"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Little sparrows nest in thatched roofs."
+  },
+  {
+    "id": "w_0325",
+    "bangla": "ঈগল",
+    "accepted": [
+      "eagle"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "An eagle soars high in the blue sky."
+  },
+  {
+    "id": "w_0326",
+    "bangla": "মৌমাছি",
+    "accepted": [
+      "bee"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Busy bees gather sweet nectar."
+  },
+  {
+    "id": "w_0327",
+    "bangla": "প্রজাপতি",
+    "accepted": [
+      "butterfly"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "A colorful butterfly fluttered by."
+  },
+  {
+    "id": "w_0328",
+    "bangla": "পিঁপড়া",
+    "accepted": [
+      "ant"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Diligent ants store food together."
+  },
+  {
+    "id": "w_0329",
+    "bangla": "মাকড়সা",
+    "accepted": [
+      "spider"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "The spider spins an intricate web."
+  },
+  {
+    "id": "w_0330",
+    "bangla": "মাছি",
+    "accepted": [
+      "fly"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Keep food covered from any fly."
+  },
+  {
+    "id": "w_0331",
+    "bangla": "মশা",
+    "accepted": [
+      "mosquito"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Use mosquito nets at night."
+  },
+  {
+    "id": "w_0332",
+    "bangla": "গাছপালা",
+    "accepted": [
+      "plants"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Water your potted plants daily."
+  },
+  {
+    "id": "w_0333",
+    "bangla": "পাতা",
+    "accepted": [
+      "leaf"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Green leaves absorb sunlight."
+  },
+  {
+    "id": "w_0334",
+    "bangla": "শাখা",
+    "accepted": [
+      "branch"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Birds roost upon the sturdy branch."
+  },
+  {
+    "id": "w_0335",
+    "bangla": "মূল",
+    "accepted": [
+      "root"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "Deep roots nourish the great tree."
+  },
+  {
+    "id": "w_0336",
+    "bangla": "বীজ",
+    "accepted": [
+      "seed"
+    ],
+    "level": 3,
+    "difficulty": "easy",
+    "example": "A tiny seed grows into a mighty oak."
+  },
+  {
+    "id": "w_0337",
+    "bangla": "বন",
+    "accepted": [
+      "forest",
+      "jungle"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "The Sundarbans is a vast mangrove forest."
+  },
+  {
+    "id": "w_0338",
+    "bangla": "পাহাড়",
+    "accepted": [
+      "hill",
+      "mountain"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "We climbed up the steep green hill."
+  },
+  {
+    "id": "w_0339",
+    "bangla": "পর্বত",
+    "accepted": [
+      "mountain"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Snow crowns the mountain peak."
+  },
+  {
+    "id": "w_0340",
+    "bangla": "উপত্যকা",
+    "accepted": [
+      "valley"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "A serene river flows through the valley."
+  },
+  {
+    "id": "w_0341",
+    "bangla": "ঝর্ণা",
+    "accepted": [
+      "fountain",
+      "spring",
+      "waterfall"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Cool water tumbles down the waterfall."
+  },
+  {
+    "id": "w_0342",
+    "bangla": "মরুভূমি",
+    "accepted": [
+      "desert"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Camels travel across the sandy desert."
+  },
+  {
+    "id": "w_0343",
+    "bangla": "দ্বীপ",
+    "accepted": [
+      "island"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "St. Martin is a coral island."
+  },
+  {
+    "id": "w_0344",
+    "bangla": "সৈকত",
+    "accepted": [
+      "beach",
+      "shore"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Cox's Bazar boasts a long sandy beach."
+  },
+  {
+    "id": "w_0345",
+    "bangla": "আকাশ",
+    "accepted": [
+      "sky"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Fluffy white clouds drift across the sky."
+  },
+  {
+    "id": "w_0346",
+    "bangla": "বিদ্যুৎ",
+    "accepted": [
+      "lightning"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Flashes of lightning lit the sky."
+  },
+  {
+    "id": "w_0347",
+    "bangla": "বজ্রপাত",
+    "accepted": [
+      "thunder"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Loud thunder rattled the windows."
+  },
+  {
+    "id": "w_0348",
+    "bangla": "ঝড়",
+    "accepted": [
+      "storm"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "A tropical storm brought heavy gales."
+  },
+  {
+    "id": "w_0349",
+    "bangla": "কুয়াশা",
+    "accepted": [
+      "fog",
+      "mist"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Dense winter fog covered the meadows."
+  },
+  {
+    "id": "w_0350",
+    "bangla": "তুষার",
+    "accepted": [
+      "snow"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "White snow covers the alpine meadows."
+  },
+  {
+    "id": "w_0351",
+    "bangla": "ঋতু",
+    "accepted": [
+      "season"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Bengal experiences six distinct seasons."
+  },
+  {
+    "id": "w_0352",
+    "bangla": "গ্রীষ্ম",
+    "accepted": [
+      "summer"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Summer brings sweet ripe mangoes."
+  },
+  {
+    "id": "w_0353",
+    "bangla": "বর্ষা",
+    "accepted": [
+      "monsoon"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Monsoon showers replenish dry farmlands."
+  },
+  {
+    "id": "w_0354",
+    "bangla": "শরৎ",
+    "accepted": [
+      "autumn"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "White kash flowers bloom in autumn."
+  },
+  {
+    "id": "w_0355",
+    "bangla": "হেমন্ত",
+    "accepted": [
+      "late autumn"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Farmers harvest golden grain in late autumn."
+  },
+  {
+    "id": "w_0356",
+    "bangla": "শীত",
+    "accepted": [
+      "winter"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Cool winter winds bring cozy warmth indoors."
+  },
+  {
+    "id": "w_0357",
+    "bangla": "বসন্ত",
+    "accepted": [
+      "spring"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Spring fills gardens with fragrant blossoms."
+  },
+  {
+    "id": "w_0358",
+    "bangla": "প্রাকৃতিক",
+    "accepted": [
+      "natural"
+    ],
+    "level": 3,
+    "difficulty": "medium",
+    "example": "Preserve our natural freshwater sources."
+  },
+  {
+    "id": "w_0359",
+    "bangla": "বন্যপ্রাণী",
+    "accepted": [
+      "wildlife"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Protect endangered wildlife habitats."
+  },
+  {
+    "id": "w_0360",
+    "bangla": "বাস্তুসংস্থান",
+    "accepted": [
+      "ecosystem"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Every wetland forms a delicate ecosystem."
+  },
+  {
+    "id": "w_0361",
+    "bangla": "জীববৈচিত্র্য",
+    "accepted": [
+      "biodiversity"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Mangroves harbor rich biodiversity."
+  },
+  {
+    "id": "w_0362",
+    "bangla": "জলবায়ু",
+    "accepted": [
+      "climate"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Global climate patterns are shifting rapidly."
+  },
+  {
+    "id": "w_0363",
+    "bangla": "ঘূর্ণিঝড়",
+    "accepted": [
+      "cyclone",
+      "hurricane"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Coastal shelters offer safety during a cyclone."
+  },
+  {
+    "id": "w_0364",
+    "bangla": "ভূমিকম্প",
+    "accepted": [
+      "earthquake"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Modern buildings are engineered to withstand an earthquake."
+  },
+  {
+    "id": "w_0365",
+    "bangla": "বনাঞ্চল",
+    "accepted": [
+      "woodland",
+      "forestry"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Conservation efforts protect dense woodland."
+  },
+  {
+    "id": "w_0366",
+    "bangla": "বিলুপ্তপ্রায়",
+    "accepted": [
+      "endangered"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Tigers are among endangered species."
+  },
+  {
+    "id": "w_0367",
+    "bangla": "সংরক্ষণ",
+    "accepted": [
+      "conservation",
+      "preservation"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Forest conservation safeguards soil quality."
+  },
+  {
+    "id": "w_0368",
+    "bangla": "অভিযোজন",
+    "accepted": [
+      "adaptation"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Camels possess unique adaptation to arid heat."
+  },
+  {
+    "id": "w_0369",
+    "bangla": "পরিযায়ী",
+    "accepted": [
+      "migratory"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Migratory birds arrive in our lakes each winter."
+  },
+  {
+    "id": "w_0370",
+    "bangla": "অনুকূল",
+    "accepted": [
+      "favorable",
+      "conducive"
+    ],
+    "level": 3,
+    "difficulty": "hard",
+    "example": "Warm rainfall creates conducive growing conditions."
+  }
+]
