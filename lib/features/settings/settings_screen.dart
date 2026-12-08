@@ -1,12 +1,10 @@
-import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:path/path.dart' as p;
-import 'package:path_provider/path_provider.dart';
 import '../../core/services/notification_service.dart';
+import '../../core/widgets/avatar_storage.dart';
 import '../../core/widgets/user_avatar.dart';
 import '../../data/providers.dart';
 import '../../domain/models/user_profile.dart';
@@ -50,20 +48,8 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
       );
       if (picked == null) return;
 
-      final docsDir = await getApplicationDocumentsDirectory();
-      final avatarsDir = Directory(p.join(docsDir.path, 'avatars'));
-      if (!avatarsDir.existsSync()) {
-        avatarsDir.createSync(recursive: true);
-      }
-
-      final ext = p.extension(picked.path).isNotEmpty
-          ? p.extension(picked.path)
-          : '.jpg';
-      final fileName = 'avatar_${DateTime.now().millisecondsSinceEpoch}$ext';
-      final destFile = File(p.join(avatarsDir.path, fileName));
-      await File(picked.path).copy(destFile.path);
-
-      await _updateProfile(profile.copyWith(avatarPath: destFile.path));
+      final savedPath = await savePickedAvatar(picked);
+      await _updateProfile(profile.copyWith(avatarPath: savedPath));
     } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(

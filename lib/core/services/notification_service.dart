@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
 class NotificationService {
@@ -12,7 +13,7 @@ class NotificationService {
 
   /// Initializes the local notification plugin with default Android settings.
   Future<void> initialize() async {
-    if (_isInitialized) return;
+    if (kIsWeb || _isInitialized) return;
 
     const androidSettings = AndroidInitializationSettings('@mipmap/ic_launcher');
     const initSettings = InitializationSettings(android: androidSettings);
@@ -23,6 +24,7 @@ class NotificationService {
 
   /// Requests notification permission on Android 13+ (API level 33+).
   Future<bool> requestPermission() async {
+    if (kIsWeb) return false;
     final androidImpl = _notificationsPlugin
         .resolvePlatformSpecificImplementation<AndroidFlutterLocalNotificationsPlugin>();
     if (androidImpl != null) {
@@ -38,6 +40,7 @@ class NotificationService {
     required String title,
     required String body,
   }) async {
+    if (kIsWeb) return;
     const androidDetails = AndroidNotificationDetails(
       'spell_bd_daily_reminders',
       'Daily Spelling Reminders',
@@ -52,11 +55,13 @@ class NotificationService {
 
   /// Cancels a scheduled reminder by [id].
   Future<void> cancelReminder(int id) async {
+    if (kIsWeb) return;
     await _notificationsPlugin.cancel(id);
   }
 
   /// Cancels all notifications.
   Future<void> cancelAll() async {
+    if (kIsWeb) return;
     await _notificationsPlugin.cancelAll();
   }
 }

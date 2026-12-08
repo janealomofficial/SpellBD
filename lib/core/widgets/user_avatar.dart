@@ -1,5 +1,5 @@
-import 'dart:io';
 import 'package:flutter/material.dart';
+import 'avatar_image_provider.dart';
 
 class PresetAvatarOption {
   final String key;
@@ -110,13 +110,32 @@ class UserAvatar extends StatelessWidget {
             ),
           );
         }
-      } else {
-        final file = File(path);
-        if (file.existsSync()) {
+      } else if (path.startsWith('data:image')) {
+        try {
+          final bytes = UriData.parse(path).contentAsBytes();
           return CircleAvatar(
             radius: radius,
             backgroundColor: fallbackBgColor,
-            backgroundImage: FileImage(file),
+            backgroundImage: MemoryImage(bytes),
+          );
+        } catch (_) {
+          // Fall back to initials avatar if data URI is malformed.
+        }
+      } else if (path.startsWith('http://') ||
+          path.startsWith('https://') ||
+          path.startsWith('blob:')) {
+        return CircleAvatar(
+          radius: radius,
+          backgroundColor: fallbackBgColor,
+          backgroundImage: NetworkImage(path),
+        );
+      } else {
+        final localImage = loadLocalAvatarImage(path);
+        if (localImage != null) {
+          return CircleAvatar(
+            radius: radius,
+            backgroundColor: fallbackBgColor,
+            backgroundImage: localImage,
           );
         }
       }

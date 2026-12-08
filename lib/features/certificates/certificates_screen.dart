@@ -1,10 +1,8 @@
-import 'dart:io';
 import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
-import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
 import '../../data/providers.dart';
@@ -35,16 +33,18 @@ class _CertificatesScreenState extends ConsumerState<CertificatesScreen> {
       if (byteData == null) return;
 
       final pngBytes = byteData.buffer.asUint8List();
-      final tempDir = await getTemporaryDirectory();
-      final file = File('${tempDir.path}/SpellBD_Certificate_${cert.milestone}.png');
-      await file.writeAsBytes(pngBytes);
-
       final caption =
           'I just earned my ${cert.milestone}-word spelling certificate on SpellBD!\n'
           'আমি SpellBD-তে ${cert.milestone} শব্দের বানান অর্জন সনদ লাভ করেছি! #SpellBD';
 
       await Share.shareXFiles(
-        [XFile(file.path)],
+        [
+          XFile.fromData(
+            pngBytes,
+            mimeType: 'image/png',
+            name: 'SpellBD_Certificate_${cert.milestone}.png',
+          ),
+        ],
         text: caption,
       );
     } catch (e) {

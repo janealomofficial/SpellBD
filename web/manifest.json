@@ -1,11 +1,11 @@
 {
-    "name": "spell_bd",
-    "short_name": "spell_bd",
+    "name": "SpellBD",
+    "short_name": "SpellBD",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0F121C",
+    "theme_color": "#7C59F3",
+    "description": "Offline-first Bangla-to-English spelling trainer app.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
